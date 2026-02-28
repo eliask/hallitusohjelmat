@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+.venv/
+uv.lock
+.python-version
+notebooks/figures_executed.ipynb

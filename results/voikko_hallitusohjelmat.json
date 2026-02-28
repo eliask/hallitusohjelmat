@@ -1,0 +1,9600 @@
+[
+  {
+    "number": 1,
+    "name": "Svinhufvud_I",
+    "year": 1917,
+    "total_tokens": 592,
+    "n_verbs": 84,
+    "n_nouns": 214,
+    "n_adjs": 96,
+    "n_passive": 8,
+    "passive_ratio": 0.09523809523809523,
+    "noun_verb_ratio": 2.5476190476190474,
+    "adj_per_10k": 1621.6216216216217,
+    "verb_per_10k": 1418.918918918919,
+    "noun_per_10k": 3614.864864864865,
+    "procrastination_per_10k": 0.0,
+    "procrastination_passive_per_10k": 0.0,
+    "builder_per_10k": 16.89189189189189,
+    "hospice_per_10k": 0.0,
+    "builder_hospice_ratio": Infinity,
+    "intent_per_10k": 33.78378378378378,
+    "mechanism_per_10k": 0.0,
+    "intent_mechanism_ratio": Infinity,
+    "hallitus_subject_per_10k": 118.24324324324326,
+    "unique_verb_lemmas": 41,
+    "unique_noun_lemmas": 134,
+    "top_verbs": [
+      [
+        "olla",
+        30
+      ],
+      [
+        "voida",
+        4
+      ],
+      [
+        "palauttaa",
+        4
+      ],
+      [
+        "täytyä",
+        4
+      ],
+      [
+        "saada",
+        4
+      ],
+      [
+        "saattaa",
+        2
+      ],
+      [
+        "tietää",
+        2
+      ],
+      [
+        "julkaista",
+        1
+      ],
+      [
+        "vihtoa",
+        1
+      ],
+      [
+        "lujittaa",
+        1
+      ],
+      [
+        "vakaannuttaa",
+        1
+      ],
+      [
+        "täyttää",
+        1
+      ],
+      [
+        "avata",
+        1
+      ],
+      [
+        "potea",
+        1
+      ],
+      [
+        "järkkyä",
+        1
+      ],
+      [
+        "liikkua",
+        1
+      ],
+      [
+        "näyttää",
+        1
+      ],
+      [
+        "seistä",
+        1
+      ],
+      [
+        "toteuttaa",
+        1
+      ],
+      [
+        "epäillä",
+        1
+      ]
+    ],
+    "top_adjs": [
+      [
+        "uusi",
+        7
+      ],
+      [
+        "tehtävä",
+        5
+      ],
+      [
+        "hyvä",
+        4
+      ],
+      [
+        "sisäinen",
+        4
+      ],
+      [
+        "välttämätön",
+        4
+      ],
+      [
+        "selvä",
+        3
+      ],
+      [
+        "täydellinen",
+        2
+      ],
+      [
+        "itsenäinen",
+        2
+      ],
+      [
+        "oleva",
+        2
+      ],
+      [
+        "vaikea",
+        2
+      ]
+    ],
+    "_builder_count": 1,
+    "_hospice_count": 0,
+    "_intent_count": 2,
+    "_mechanism_count": 0,
+    "_procrastination_count": 0
+  },
+  {
+    "number": 2,
+    "name": "Svinhufvud",
+    "year": 1917,
+    "total_tokens": 334,
+    "n_verbs": 44,
+    "n_nouns": 148,
+    "n_adjs": 41,
+    "n_passive": 1,
+    "passive_ratio": 0.022727272727272728,
+    "noun_verb_ratio": 3.3636363636363638,
+    "adj_per_10k": 1227.5449101796407,
+    "verb_per_10k": 1317.365269461078,
+    "noun_per_10k": 4431.137724550898,
+    "procrastination_per_10k": 29.940119760479043,
+    "procrastination_passive_per_10k": 0.0,
+    "builder_per_10k": 59.880239520958085,
+    "hospice_per_10k": 29.940119760479043,
+    "builder_hospice_ratio": 2.0,
+    "intent_per_10k": 29.940119760479043,
+    "mechanism_per_10k": 29.940119760479043,
+    "intent_mechanism_ratio": 1.0,
+    "hallitus_subject_per_10k": 149.7005988023952,
+    "unique_verb_lemmas": 28,
+    "unique_noun_lemmas": 93,
+    "top_verbs": [
+      [
+        "olla",
+        11
+      ],
+      [
+        "tulla",
+        7
+      ],
+      [
+        "muuttaa",
+        1
+      ],
+      [
+        "katsoa",
+        1
+      ],
+      [
+        "voida",
+        1
+      ],
+      [
+        "astua",
+        1
+      ],
+      [
+        "seurata",
+        1
+      ],
+      [
+        "lujittaa",
+        1
+      ],
+      [
+        "turvata",
+        1
+      ],
+      [
+        "aikaansaada",
+        1
+      ],
+      [
+        "edeltää",
+        1
+      ],
+      [
+        "liittyä",
+        1
+      ],
+      [
+        "järjestää",
+        1
+      ],
+      [
+        "vapauttaa",
+        1
+      ],
+      [
+        "periä",
+        1
+      ],
+      [
+        "hoitaa",
+        1
+      ],
+      [
+        "selvittää",
+        1
+      ],
+      [
+        "korjata",
+        1
+      ],
+      [
+        "epäillä",
+        1
+      ],
+      [
+        "kannattaa",
+        1
+      ]
+    ],
+    "top_adjs": [
+      [
+        "uusi",
+        3
+      ],
+      [
+        "tietty",
+        3
+      ],
+      [
+        "tapahtunut",
+        3
+      ],
+      [
+        "uusittu",
+        2
+      ],
+      [
+        "tehtävä",
+        2
+      ],
+      [
+        "sisäinen",
+        2
+      ],
+      [
+        "julkaissut",
+        1
+      ],
+      [
+        "julkaistu",
+        1
+      ],
+      [
+        "vahvistettu",
+        1
+      ],
+      [
+        "pysyvä",
+        1
+      ]
+    ],
+    "_builder_count": 2,
+    "_hospice_count": 1,
+    "_intent_count": 1,
+    "_mechanism_count": 1,
+    "_procrastination_count": 1
+  },
+  {
+    "number": 3,
+    "name": "Paasikivi",
+    "year": 1918,
+    "total_tokens": 539,
+    "n_verbs": 87,
+    "n_nouns": 220,
+    "n_adjs": 75,
+    "n_passive": 9,
+    "passive_ratio": 0.10344827586206896,
+    "noun_verb_ratio": 2.528735632183908,
+    "adj_per_10k": 1391.465677179963,
+    "verb_per_10k": 1614.100185528757,
+    "noun_per_10k": 4081.6326530612246,
+    "procrastination_per_10k": 0.0,
+    "procrastination_passive_per_10k": 0.0,
+    "builder_per_10k": 37.10575139146568,
+    "hospice_per_10k": 92.7643784786642,
+    "builder_hospice_ratio": 0.4,
+    "intent_per_10k": 55.65862708719852,
+    "mechanism_per_10k": 0.0,
+    "intent_mechanism_ratio": Infinity,
+    "hallitus_subject_per_10k": 92.7643784786642,
+    "unique_verb_lemmas": 45,
+    "unique_noun_lemmas": 123,
+    "top_verbs": [
+      [
+        "olla",
+        26
+      ],
+      [
+        "saada",
+        6
+      ],
+      [
+        "koettaa",
+        5
+      ],
+      [
+        "turvata",
+        4
+      ],
+      [
+        "voida",
+        3
+      ],
+      [
+        "voittaa",
+        2
+      ],
+      [
+        "edistää",
+        2
+      ],
+      [
+        "vastata",
+        2
+      ],
+      [
+        "käydä",
+        1
+      ],
+      [
+        "kohdata",
+        1
+      ],
+      [
+        "riippua",
+        1
+      ],
+      [
+        "toimia",
+        1
+      ],
+      [
+        "suorittaa",
+        1
+      ],
+      [
+        "elää",
+        1
+      ],
+      [
+        "pitää",
+        1
+      ],
+      [
+        "tarkata",
+        1
+      ],
+      [
+        "noudattaa",
+        1
+      ],
+      [
+        "rakentaa",
+        1
+      ],
+      [
+        "herättää",
+        1
+      ],
+      [
+        "kiinnittää",
+        1
+      ]
+    ],
+    "top_adjs": [
+      [
+        "hyvä",
+        4
+      ],
+      [
+        "tehtävä",
+        3
+      ],
+      [
+        "tärkeä",
+        3
+      ],
+      [
+        "oleva",
+        3
+      ],
+      [
+        "yhteinen",
+        2
+      ],
+      [
+        "raskas",
+        2
+      ],
+      [
+        "kallis",
+        2
+      ],
+      [
+        "mahdollinen",
+        2
+      ],
+      [
+        "itsenäinen",
+        2
+      ],
+      [
+        "säilytettävä",
+        2
+      ]
+    ],
+    "_builder_count": 2,
+    "_hospice_count": 5,
+    "_intent_count": 3,
+    "_mechanism_count": 0,
+    "_procrastination_count": 0
+  },
+  {
+    "number": 4,
+    "name": "Ingman",
+    "year": 1918,
+    "total_tokens": 791,
+    "n_verbs": 129,
+    "n_nouns": 309,
+    "n_adjs": 147,
+    "n_passive": 16,
+    "passive_ratio": 0.12403100775193798,
+    "noun_verb_ratio": 2.395348837209302,
+    "adj_per_10k": 1858.4070796460178,
+    "verb_per_10k": 1630.8470290771177,
+    "noun_per_10k": 3906.4475347661187,
+    "procrastination_per_10k": 0.0,
+    "procrastination_passive_per_10k": 0.0,
+    "builder_per_10k": 25.28445006321113,
+    "hospice_per_10k": 50.56890012642226,
+    "builder_hospice_ratio": 0.5,
+    "intent_per_10k": 50.56890012642226,
+    "mechanism_per_10k": 0.0,
+    "intent_mechanism_ratio": Infinity,
+    "hallitus_subject_per_10k": 151.70670037926675,
+    "unique_verb_lemmas": 71,
+    "unique_noun_lemmas": 189,
+    "top_verbs": [
+      [
+        "olla",
+        34
+      ],
+      [
+        "saada",
+        5
+      ],
+      [
+        "voida",
+        4
+      ],
+      [
+        "ryhtyä",
+        3
+      ],
+      [
+        "pitää",
+        3
+      ],
+      [
+        "tulla",
+        2
+      ],
+      [
+        "onnistua",
+        2
+      ],
+      [
+        "säilyttää",
+        2
+      ],
+      [
+        "odottaa",
+        2
+      ],
+      [
+        "pyrkiä",
+        2
+      ],
+      [
+        "vihtoa",
+        2
+      ],
+      [
+        "vallita",
+        2
+      ],
+      [
+        "noudattaa",
+        2
+      ],
+      [
+        "tahtoa",
+        2
+      ],
+      [
+        "järjestää",
+        2
+      ],
+      [
+        "helpottaa",
+        2
+      ],
+      [
+        "toivoa",
+        2
+      ],
+      [
+        "elää",
+        2
+      ],
+      [
+        "saavuttaa",
+        2
+      ],
+      [
+        "täyttää",
+        1
+      ]
+    ],
+    "top_adjs": [
+      [
+        "tehtävä",
+        4
+      ],
+      [
+        "eri",
+        4
+      ],
+      [
+        "taloudellinen",
+        4
+      ],
+      [
+        "hyvä",
+        3
+      ],
+      [
+        "viime",
+        3
+      ],
+      [
+        "yleinen",
+        2
+      ],
+      [
+        "tärkeä",
+        2
+      ],
+      [
+        "tarkka",
+        2
+      ],
+      [
+        "vakiinnutettava",
+        2
+      ],
+      [
+        "kansallinen",
+        2
+      ]
+    ],
+    "_builder_count": 2,
+    "_hospice_count": 4,
+    "_intent_count": 4,
+    "_mechanism_count": 0,
+    "_procrastination_count": 0
+  },
+  {
+    "number": 5,
+    "name": "Castrén_I",
+    "year": 1919,
+    "total_tokens": 917,
+    "n_verbs": 156,
+    "n_nouns": 368,
+    "n_adjs": 164,
+    "n_passive": 5,
+    "passive_ratio": 0.03205128205128205,
+    "noun_verb_ratio": 2.358974358974359,
+    "adj_per_10k": 1788.4405670665212,
+    "verb_per_10k": 1701.1995637949838,
+    "noun_per_10k": 4013.0861504907307,
+    "procrastination_per_10k": 10.905125408942203,
+    "procrastination_passive_per_10k": 0.0,
+    "builder_per_10k": 76.33587786259541,
+    "hospice_per_10k": 32.715376226826606,
+    "builder_hospice_ratio": 2.3333333333333335,
+    "intent_per_10k": 76.33587786259541,
+    "mechanism_per_10k": 10.905125408942203,
+    "intent_mechanism_ratio": 7.0,
+    "hallitus_subject_per_10k": 207.19738276990185,
+    "unique_verb_lemmas": 66,
+    "unique_noun_lemmas": 207,
+    "top_verbs": [
+      [
+        "olla",
+        42
+      ],
+      [
+        "tulla",
+        15
+      ],
+      [
+        "toivoa",
+        5
+      ],
+      [
+        "pitää",
+        4
+      ],
+      [
+        "suhtautua",
+        3
+      ],
+      [
+        "toteuttaa",
+        3
+      ],
+      [
+        "tukea",
+        3
+      ],
+      [
+        "tarkoittaa",
+        3
+      ],
+      [
+        "pyrkiä",
+        3
+      ],
+      [
+        "järjestää",
+        3
+      ],
+      [
+        "saattaa",
+        3
+      ],
+      [
+        "luoda",
+        2
+      ],
+      [
+        "määrätä",
+        2
+      ],
+      [
+        "aikaansaada",
+        2
+      ],
+      [
+        "vastata",
+        2
+      ],
+      [
+        "saada",
+        2
+      ],
+      [
+        "todeta",
+        2
+      ],
+      [
+        "säilyttää",
+        2
+      ],
+      [
+        "säilyä",
+        2
+      ],
+      [
+        "tehdä",
+        2
+      ]
+    ],
+    "top_adjs": [
+      [
+        "tehtävä",
+        10
+      ],
+      [
+        "tietoinen",
+        6
+      ],
+      [
+        "yhteiskunnallinen",
+        6
+      ],
+      [
+        "eri",
+        5
+      ],
+      [
+        "rahallinen",
+        5
+      ],
+      [
+        "itsenäinen",
+        4
+      ],
+      [
+        "yhteinen",
+        4
+      ],
+      [
+        "uusi",
+        3
+      ],
+      [
+        "mahdollinen",
+        3
+      ],
+      [
+        "koettava",
+        3
+      ]
+    ],
+    "_builder_count": 7,
+    "_hospice_count": 3,
+    "_intent_count": 7,
+    "_mechanism_count": 1,
+    "_procrastination_count": 1
+  },
+  {
+    "number": 6,
+    "name": "Vennola",
+    "year": 1919,
+    "total_tokens": 1027,
+    "n_verbs": 163,
+    "n_nouns": 386,
+    "n_adjs": 198,
+    "n_passive": 8,
+    "passive_ratio": 0.049079754601226995,
+    "noun_verb_ratio": 2.3680981595092025,
+    "adj_per_10k": 1927.9454722492699,
+    "verb_per_10k": 1587.147030185005,
+    "noun_per_10k": 3758.519961051607,
+    "procrastination_per_10k": 0.0,
+    "procrastination_passive_per_10k": 0.0,
+    "builder_per_10k": 58.422590068159685,
+    "hospice_per_10k": 87.63388510223953,
+    "builder_hospice_ratio": 0.6666666666666666,
+    "intent_per_10k": 77.89678675754625,
+    "mechanism_per_10k": 19.474196689386563,
+    "intent_mechanism_ratio": 4.0,
+    "hallitus_subject_per_10k": 146.0564751703992,
+    "unique_verb_lemmas": 89,
+    "unique_noun_lemmas": 232,
+    "top_verbs": [
+      [
+        "olla",
+        38
+      ],
+      [
+        "voida",
+        6
+      ],
+      [
+        "turvata",
+        4
+      ],
+      [
+        "palauttaa",
+        3
+      ],
+      [
+        "vastata",
+        3
+      ],
+      [
+        "tukea",
+        3
+      ],
+      [
+        "aikaansaada",
+        3
+      ],
+      [
+        "saavuttaa",
+        3
+      ],
+      [
+        "toteuttaa",
+        3
+      ],
+      [
+        "jatkaa",
+        2
+      ],
+      [
+        "saattaa",
+        2
+      ],
+      [
+        "tehdä",
+        2
+      ],
+      [
+        "myötävaikuttaa",
+        2
+      ],
+      [
+        "käydä",
+        2
+      ],
+      [
+        "edistää",
+        2
+      ],
+      [
+        "toivoa",
+        2
+      ],
+      [
+        "pitää",
+        2
+      ],
+      [
+        "joutua",
+        2
+      ],
+      [
+        "elää",
+        2
+      ],
+      [
+        "sallia",
+        2
+      ]
+    ],
+    "top_adjs": [
+      [
+        "oleva",
+        7
+      ],
+      [
+        "täysi",
+        6
+      ],
+      [
+        "uusi",
+        5
+      ],
+      [
+        "valtiollinen",
+        5
+      ],
+      [
+        "lähin",
+        5
+      ],
+      [
+        "pyrittävä",
+        5
+      ],
+      [
+        "tehtävä",
+        4
+      ],
+      [
+        "säännöllinen",
+        4
+      ],
+      [
+        "välttämätön",
+        4
+      ],
+      [
+        "kansainvälinen",
+        4
+      ]
+    ],
+    "_builder_count": 6,
+    "_hospice_count": 9,
+    "_intent_count": 8,
+    "_mechanism_count": 2,
+    "_procrastination_count": 0
+  },
+  {
+    "number": 7,
+    "name": "Erich",
+    "year": 1920,
+    "total_tokens": 541,
+    "n_verbs": 100,
+    "n_nouns": 225,
+    "n_adjs": 64,
+    "n_passive": 4,
+    "passive_ratio": 0.04,
+    "noun_verb_ratio": 2.25,
+    "adj_per_10k": 1182.9944547134935,
+    "verb_per_10k": 1848.4288354898338,
+    "noun_per_10k": 4158.964879852126,
+    "procrastination_per_10k": 0.0,
+    "procrastination_passive_per_10k": 0.0,
+    "builder_per_10k": 147.8743068391867,
+    "hospice_per_10k": 18.484288354898336,
+    "builder_hospice_ratio": 8.0,
+    "intent_per_10k": 55.45286506469501,
+    "mechanism_per_10k": 73.93715341959334,
+    "intent_mechanism_ratio": 0.75,
+    "hallitus_subject_per_10k": 277.2643253234751,
+    "unique_verb_lemmas": 50,
+    "unique_noun_lemmas": 134,
+    "top_verbs": [
+      [
+        "olla",
+        17
+      ],
+      [
+        "tulla",
+        12
+      ],
+      [
+        "kehittää",
+        6
+      ],
+      [
+        "pitää",
+        5
+      ],
+      [
+        "voittaa",
+        3
+      ],
+      [
+        "noudattaa",
+        3
+      ],
+      [
+        "kiinnittää",
+        3
+      ],
+      [
+        "saattaa",
+        2
+      ],
+      [
+        "tehdä",
+        2
+      ],
+      [
+        "toteuttaa",
+        2
+      ],
+      [
+        "vaatia",
+        2
+      ],
+      [
+        "valvoa",
+        2
+      ],
+      [
+        "järjestää",
+        2
+      ],
+      [
+        "supistaa",
+        2
+      ],
+      [
+        "asettaa",
+        2
+      ],
+      [
+        "astua",
+        1
+      ],
+      [
+        "käydä",
+        1
+      ],
+      [
+        "tahtoa",
+        1
+      ],
+      [
+        "säilyttää",
+        1
+      ],
+      [
+        "työskennellä",
+        1
+      ]
+    ],
+    "top_adjs": [
+      [
+        "taloudellinen",
+        5
+      ],
+      [
+        "tietoinen",
+        3
+      ],
+      [
+        "yhteinen",
+        3
+      ],
+      [
+        "välttämätön",
+        3
+      ],
+      [
+        "yleinen",
+        2
+      ],
+      [
+        "oleva",
+        2
+      ],
+      [
+        "eri",
+        2
+      ],
+      [
+        "tärkeä",
+        2
+      ],
+      [
+        "tehtävä",
+        2
+      ],
+      [
+        "tarkka",
+        2
+      ]
+    ],
+    "_builder_count": 8,
+    "_hospice_count": 1,
+    "_intent_count": 3,
+    "_mechanism_count": 4,
+    "_procrastination_count": 0
+  },
+  {
+    "number": 9,
+    "name": "Cajander",
+    "year": 1922,
+    "total_tokens": 474,
+    "n_verbs": 74,
+    "n_nouns": 210,
+    "n_adjs": 72,
+    "n_passive": 4,
+    "passive_ratio": 0.05405405405405406,
+    "noun_verb_ratio": 2.8378378378378377,
+    "adj_per_10k": 1518.987341772152,
+    "verb_per_10k": 1561.181434599156,
+    "noun_per_10k": 4430.379746835442,
+    "procrastination_per_10k": 0.0,
+    "procrastination_passive_per_10k": 0.0,
+    "builder_per_10k": 84.38818565400844,
+    "hospice_per_10k": 147.67932489451476,
+    "builder_hospice_ratio": 0.5714285714285714,
+    "intent_per_10k": 105.48523206751054,
+    "mechanism_per_10k": 0.0,
+    "intent_mechanism_ratio": Infinity,
+    "hallitus_subject_per_10k": 274.26160337552744,
+    "unique_verb_lemmas": 43,
+    "unique_noun_lemmas": 116,
+    "top_verbs": [
+      [
+        "olla",
+        13
+      ],
+      [
+        "tulla",
+        8
+      ],
+      [
+        "säilyttää",
+        3
+      ],
+      [
+        "toivoa",
+        3
+      ],
+      [
+        "ottaa",
+        2
+      ],
+      [
+        "voida",
+        2
+      ],
+      [
+        "toteuttaa",
+        2
+      ],
+      [
+        "kehittää",
+        2
+      ],
+      [
+        "turvata",
+        2
+      ],
+      [
+        "tukea",
+        2
+      ],
+      [
+        "huolehtia",
+        2
+      ],
+      [
+        "pyrkiä",
+        2
+      ],
+      [
+        "jatkaa",
+        1
+      ],
+      [
+        "vahvistaa",
+        1
+      ],
+      [
+        "lujittaa",
+        1
+      ],
+      [
+        "tarkoittaa",
+        1
+      ],
+      [
+        "tahtoa",
+        1
+      ],
+      [
+        "pitää",
+        1
+      ],
+      [
+        "yhdistää",
+        1
+      ],
+      [
+        "luottaa",
+        1
+      ]
+    ],
+    "top_adjs": [
+      [
+        "taloudellinen",
+        4
+      ],
+      [
+        "kansainvälinen",
+        3
+      ],
+      [
+        "yleinen",
+        2
+      ],
+      [
+        "valtiollinen",
+        2
+      ],
+      [
+        "oleva",
+        2
+      ],
+      [
+        "rauhallinen",
+        2
+      ],
+      [
+        "kansallinen",
+        2
+      ],
+      [
+        "ystävällinen",
+        2
+      ],
+      [
+        "hyvä",
+        2
+      ],
+      [
+        "yhteiskunnallinen",
+        2
+      ]
+    ],
+    "_builder_count": 4,
+    "_hospice_count": 7,
+    "_intent_count": 5,
+    "_mechanism_count": 0,
+    "_procrastination_count": 0
+  },
+  {
+    "number": 11,
+    "name": "Cajander_II",
+    "year": 1924,
+    "total_tokens": 548,
+    "n_verbs": 99,
+    "n_nouns": 234,
+    "n_adjs": 90,
+    "n_passive": 5,
+    "passive_ratio": 0.050505050505050504,
+    "noun_verb_ratio": 2.3636363636363638,
+    "adj_per_10k": 1642.3357664233577,
+    "verb_per_10k": 1806.5693430656934,
+    "noun_per_10k": 4270.07299270073,
+    "procrastination_per_10k": 0.0,
+    "procrastination_passive_per_10k": 0.0,
+    "builder_per_10k": 109.48905109489051,
+    "hospice_per_10k": 91.24087591240875,
+    "builder_hospice_ratio": 1.2,
+    "intent_per_10k": 72.99270072992701,
+    "mechanism_per_10k": 91.24087591240875,
+    "intent_mechanism_ratio": 0.8,
+    "hallitus_subject_per_10k": 310.2189781021898,
+    "unique_verb_lemmas": 55,
+    "unique_noun_lemmas": 141,
+    "top_verbs": [
+      [
+        "olla",
+        15
+      ],
+      [
+        "pitää",
+        6
+      ],
+      [
+        "kehittää",
+        6
+      ],
+      [
+        "poistaa",
+        4
+      ],
+      [
+        "tulla",
+        3
+      ],
+      [
+        "kohottaa",
+        3
+      ],
+      [
+        "tukea",
+        3
+      ],
+      [
+        "helpottaa",
+        3
+      ],
+      [
+        "voida",
+        2
+      ],
+      [
+        "saattaa",
+        2
+      ],
+      [
+        "tahtoa",
+        2
+      ],
+      [
+        "toimia",
+        2
+      ],
+      [
+        "kiinnittää",
+        2
+      ],
+      [
+        "tarkata",
+        2
+      ],
+      [
+        "ylläpitää",
+        2
+      ],
+      [
+        "kannattaa",
+        2
+      ],
+      [
+        "estää",
+        2
+      ],
+      [
+        "katsoa",
+        1
+      ],
+      [
+        "turvata",
+        1
+      ],
+      [
+        "vaatia",
+        1
+      ]
+    ],
+    "top_adjs": [
+      [
+        "tärkeä",
+        7
+      ],
+      [
+        "tehtävä",
+        5
+      ],
+      [
+        "hyvä",
+        3
+      ],
+      [
+        "raskas",
+        3
+      ],
+      [
+        "oleva",
+        3
+      ],
+      [
+        "välttämätön",
+        2
+      ],
+      [
+        "isänmaallinen",
+        2
+      ],
+      [
+        "saava",
+        2
+      ],
+      [
+        "rauhallinen",
+        2
+      ],
+      [
+        "eritty",
+        2
+      ]
+    ],
+    "_builder_count": 6,
+    "_hospice_count": 5,
+    "_intent_count": 4,
+    "_mechanism_count": 5,
+    "_procrastination_count": 0
+  },
+  {
+    "number": 12,
+    "name": "Ingman_II",
+    "year": 1924,
+    "total_tokens": 223,
+    "n_verbs": 41,
+    "n_nouns": 89,
+    "n_adjs": 50,
+    "n_passive": 0,
+    "passive_ratio": 0.0,
+    "noun_verb_ratio": 2.1707317073170733,
+    "adj_per_10k": 2242.1524663677133,
+    "verb_per_10k": 1838.5650224215246,
+    "noun_per_10k": 3991.031390134529,
+    "procrastination_per_10k": 0.0,
+    "procrastination_passive_per_10k": 0.0,
+    "builder_per_10k": 89.68609865470852,
+    "hospice_per_10k": 89.68609865470852,
+    "builder_hospice_ratio": 1.0,
+    "intent_per_10k": 224.2152466367713,
+    "mechanism_per_10k": 44.84304932735426,
+    "intent_mechanism_ratio": 5.0,
+    "hallitus_subject_per_10k": 538.1165919282512,
+    "unique_verb_lemmas": 27,
+    "unique_noun_lemmas": 64,
+    "top_verbs": [
+      [
+        "olla",
+        11
+      ],
+      [
+        "estää",
+        2
+      ],
+      [
+        "vaatia",
+        2
+      ],
+      [
+        "tukea",
+        2
+      ],
+      [
+        "kehittää",
+        2
+      ],
+      [
+        "ryhtyä",
+        1
+      ],
+      [
+        "pitää",
+        1
+      ],
+      [
+        "lujittaa",
+        1
+      ],
+      [
+        "elää",
+        1
+      ],
+      [
+        "jatkaa",
+        1
+      ],
+      [
+        "pyrkiä",
+        1
+      ],
+      [
+        "ylläpitää",
+        1
+      ],
+      [
+        "edistää",
+        1
+      ],
+      [
+        "syventää",
+        1
+      ],
+      [
+        "voimistuttaa",
+        1
+      ],
+      [
+        "sallia",
+        1
+      ],
+      [
+        "liikkua",
+        1
+      ],
+      [
+        "käyttää",
+        1
+      ],
+      [
+        "katsoa",
+        1
+      ],
+      [
+        "parantaa",
+        1
+      ]
+    ],
+    "top_adjs": [
+      [
+        "oleva",
+        2
+      ],
+      [
+        "erityinen",
+        2
+      ],
+      [
+        "tehokas",
+        2
+      ],
+      [
+        "yleinen",
+        1
+      ],
+      [
+        "valtiollinen",
+        1
+      ],
+      [
+        "ystävällinen",
+        1
+      ],
+      [
+        "luottamuksellinen",
+        1
+      ],
+      [
+        "ponnistava",
+        1
+      ],
+      [
+        "yhteiskuntavastainen",
+        1
+      ],
+      [
+        "perustuva",
+        1
+      ]
+    ],
+    "_builder_count": 2,
+    "_hospice_count": 2,
+    "_intent_count": 5,
+    "_mechanism_count": 1,
+    "_procrastination_count": 0
+  },
+  {
+    "number": 13,
+    "name": "Tulenheimo",
+    "year": 1925,
+    "total_tokens": 501,
+    "n_verbs": 75,
+    "n_nouns": 210,
+    "n_adjs": 71,
+    "n_passive": 4,
+    "passive_ratio": 0.05333333333333334,
+    "noun_verb_ratio": 2.8,
+    "adj_per_10k": 1417.1656686626745,
+    "verb_per_10k": 1497.0059880239519,
+    "noun_per_10k": 4191.616766467066,
+    "procrastination_per_10k": 0.0,
+    "procrastination_passive_per_10k": 0.0,
+    "builder_per_10k": 59.880239520958085,
+    "hospice_per_10k": 119.76047904191617,
+    "builder_hospice_ratio": 0.5,
+    "intent_per_10k": 79.84031936127744,
+    "mechanism_per_10k": 0.0,
+    "intent_mechanism_ratio": Infinity,
+    "hallitus_subject_per_10k": 159.68063872255487,
+    "unique_verb_lemmas": 51,
+    "unique_noun_lemmas": 130,
+    "top_verbs": [
+      [
+        "olla",
+        11
+      ],
+      [
+        "tulla",
+        5
+      ],
+      [
+        "kehittää",
+        3
+      ],
+      [
+        "jatkaa",
+        2
+      ],
+      [
+        "ottaa",
+        2
+      ],
+      [
+        "katsoa",
+        2
+      ],
+      [
+        "lujittaa",
+        2
+      ],
+      [
+        "tarkoittaa",
+        2
+      ],
+      [
+        "kohottaa",
+        2
+      ],
+      [
+        "tukea",
+        2
+      ],
+      [
+        "ylläpitää",
+        2
+      ],
+      [
+        "syntyä",
+        1
+      ],
+      [
+        "antaa",
+        1
+      ],
+      [
+        "hankkia",
+        1
+      ],
+      [
+        "aiheuttaa",
+        1
+      ],
+      [
+        "käydä",
+        1
+      ],
+      [
+        "varustaa",
+        1
+      ],
+      [
+        "suojata",
+        1
+      ],
+      [
+        "vastata",
+        1
+      ],
+      [
+        "pyrkiä",
+        1
+      ]
+    ],
+    "top_adjs": [
+      [
+        "taloudellinen",
+        4
+      ],
+      [
+        "kansainvälinen",
+        3
+      ],
+      [
+        "rauhallinen",
+        3
+      ],
+      [
+        "yleinen",
+        2
+      ],
+      [
+        "välttämätön",
+        2
+      ],
+      [
+        "siveellinen",
+        2
+      ],
+      [
+        "tehtävä",
+        2
+      ],
+      [
+        "kehitty",
+        2
+      ],
+      [
+        "tuotannollinen",
+        2
+      ],
+      [
+        "tärkeä",
+        2
+      ]
+    ],
+    "_builder_count": 3,
+    "_hospice_count": 6,
+    "_intent_count": 4,
+    "_mechanism_count": 0,
+    "_procrastination_count": 0
+  },
+  {
+    "number": 14,
+    "name": "Kallio_II",
+    "year": 1925,
+    "total_tokens": 995,
+    "n_verbs": 195,
+    "n_nouns": 375,
+    "n_adjs": 143,
+    "n_passive": 16,
+    "passive_ratio": 0.08205128205128205,
+    "noun_verb_ratio": 1.9230769230769231,
+    "adj_per_10k": 1437.1859296482412,
+    "verb_per_10k": 1959.7989949748742,
+    "noun_per_10k": 3768.844221105528,
+    "procrastination_per_10k": 0.0,
+    "procrastination_passive_per_10k": 0.0,
+    "builder_per_10k": 90.45226130653266,
+    "hospice_per_10k": 50.25125628140704,
+    "builder_hospice_ratio": 1.8,
+    "intent_per_10k": 110.55276381909549,
+    "mechanism_per_10k": 10.050251256281408,
+    "intent_mechanism_ratio": 11.0,
+    "hallitus_subject_per_10k": 261.3065326633166,
+    "unique_verb_lemmas": 75,
+    "unique_noun_lemmas": 210,
+    "top_verbs": [
+      [
+        "olla",
+        50
+      ],
+      [
+        "tulla",
+        23
+      ],
+      [
+        "kehittää",
+        7
+      ],
+      [
+        "haluta",
+        6
+      ],
+      [
+        "aikaansaada",
+        5
+      ],
+      [
+        "ryhtyä",
+        4
+      ],
+      [
+        "työskennellä",
+        4
+      ],
+      [
+        "kiinnittää",
+        4
+      ],
+      [
+        "kohottaa",
+        4
+      ],
+      [
+        "pyrkiä",
+        4
+      ],
+      [
+        "saada",
+        3
+      ],
+      [
+        "tukea",
+        3
+      ],
+      [
+        "pitää",
+        3
+      ],
+      [
+        "suhtautua",
+        3
+      ],
+      [
+        "nauttia",
+        2
+      ],
+      [
+        "aikoa",
+        2
+      ],
+      [
+        "noudattaa",
+        2
+      ],
+      [
+        "voida",
+        2
+      ],
+      [
+        "edistää",
+        2
+      ],
+      [
+        "yleistää",
+        2
+      ]
+    ],
+    "top_adjs": [
+      [
+        "välttämätön",
+        5
+      ],
+      [
+        "kansainvälinen",
+        5
+      ],
+      [
+        "tärkeä",
+        5
+      ],
+      [
+        "suuri",
+        4
+      ],
+      [
+        "taloudellinen",
+        3
+      ],
+      [
+        "erikoinen",
+        3
+      ],
+      [
+        "tuleva",
+        3
+      ],
+      [
+        "erinäinen",
+        3
+      ],
+      [
+        "melkoinen",
+        3
+      ],
+      [
+        "kunnallinen",
+        3
+      ]
+    ],
+    "_builder_count": 9,
+    "_hospice_count": 5,
+    "_intent_count": 11,
+    "_mechanism_count": 1,
+    "_procrastination_count": 0
+  },
+  {
+    "number": 15,
+    "name": "Tanner",
+    "year": 1926,
+    "total_tokens": 770,
+    "n_verbs": 130,
+    "n_nouns": 320,
+    "n_adjs": 140,
+    "n_passive": 10,
+    "passive_ratio": 0.07692307692307693,
+    "noun_verb_ratio": 2.4615384615384617,
+    "adj_per_10k": 1818.1818181818182,
+    "verb_per_10k": 1688.3116883116884,
+    "noun_per_10k": 4155.844155844156,
+    "procrastination_per_10k": 25.974025974025974,
+    "procrastination_passive_per_10k": 0.0,
+    "builder_per_10k": 90.9090909090909,
+    "hospice_per_10k": 51.94805194805195,
+    "builder_hospice_ratio": 1.75,
+    "intent_per_10k": 116.88311688311688,
+    "mechanism_per_10k": 12.987012987012987,
+    "intent_mechanism_ratio": 9.0,
+    "hallitus_subject_per_10k": 194.8051948051948,
+    "unique_verb_lemmas": 71,
+    "unique_noun_lemmas": 192,
+    "top_verbs": [
+      [
+        "olla",
+        21
+      ],
+      [
+        "saada",
+        8
+      ],
+      [
+        "tulla",
+        5
+      ],
+      [
+        "pitää",
+        4
+      ],
+      [
+        "parantaa",
+        4
+      ],
+      [
+        "tukea",
+        4
+      ],
+      [
+        "kehittää",
+        3
+      ],
+      [
+        "puolustaa",
+        3
+      ],
+      [
+        "vähentää",
+        3
+      ],
+      [
+        "kohottaa",
+        3
+      ],
+      [
+        "ylläpitää",
+        2
+      ],
+      [
+        "toivoa",
+        2
+      ],
+      [
+        "selvittää",
+        2
+      ],
+      [
+        "henkiä",
+        2
+      ],
+      [
+        "pohjautua",
+        2
+      ],
+      [
+        "tarvita",
+        2
+      ],
+      [
+        "toteuttaa",
+        2
+      ],
+      [
+        "ryhtyä",
+        2
+      ],
+      [
+        "ottaa",
+        2
+      ],
+      [
+        "vaatia",
+        2
+      ]
+    ],
+    "top_adjs": [
+      [
+        "tehtävä",
+        7
+      ],
+      [
+        "taloudellinen",
+        6
+      ],
+      [
+        "tärkeä",
+        5
+      ],
+      [
+        "luja",
+        4
+      ],
+      [
+        "hyvä",
+        3
+      ],
+      [
+        "tarkoittava",
+        3
+      ],
+      [
+        "tarpeellinen",
+        3
+      ],
+      [
+        "yleinen",
+        2
+      ],
+      [
+        "jatkuva",
+        2
+      ],
+      [
+        "luottamuksellinen",
+        2
+      ]
+    ],
+    "_builder_count": 7,
+    "_hospice_count": 4,
+    "_intent_count": 9,
+    "_mechanism_count": 1,
+    "_procrastination_count": 2
+  },
+  {
+    "number": 17,
+    "name": "Mantere",
+    "year": 1928,
+    "total_tokens": 467,
+    "n_verbs": 80,
+    "n_nouns": 211,
+    "n_adjs": 67,
+    "n_passive": 3,
+    "passive_ratio": 0.0375,
+    "noun_verb_ratio": 2.6375,
+    "adj_per_10k": 1434.6895074946467,
+    "verb_per_10k": 1713.0620985010705,
+    "noun_per_10k": 4518.201284796574,
+    "procrastination_per_10k": 0.0,
+    "procrastination_passive_per_10k": 0.0,
+    "builder_per_10k": 149.8929336188437,
+    "hospice_per_10k": 64.23982869379014,
+    "builder_hospice_ratio": 2.3333333333333335,
+    "intent_per_10k": 128.4796573875803,
+    "mechanism_per_10k": 0.0,
+    "intent_mechanism_ratio": Infinity,
+    "hallitus_subject_per_10k": 321.19914346895075,
+    "unique_verb_lemmas": 46,
+    "unique_noun_lemmas": 127,
+    "top_verbs": [
+      [
+        "tulla",
+        10
+      ],
+      [
+        "olla",
+        8
+      ],
+      [
+        "kehittää",
+        5
+      ],
+      [
+        "ryhtyä",
+        2
+      ],
+      [
+        "laatia",
+        2
+      ],
+      [
+        "voida",
+        2
+      ],
+      [
+        "lujittaa",
+        2
+      ],
+      [
+        "vallita",
+        2
+      ],
+      [
+        "tukea",
+        2
+      ],
+      [
+        "kiinnittää",
+        2
+      ],
+      [
+        "parantaa",
+        2
+      ],
+      [
+        "pyrkiä",
+        2
+      ],
+      [
+        "saada",
+        2
+      ],
+      [
+        "katsoa",
+        2
+      ],
+      [
+        "toteuttaa",
+        2
+      ],
+      [
+        "ottaa",
+        2
+      ],
+      [
+        "ylläpitää",
+        2
+      ],
+      [
+        "vaalia",
+        1
+      ],
+      [
+        "pyytää",
+        1
+      ],
+      [
+        "suorittaa",
+        1
+      ]
+    ],
+    "top_adjs": [
+      [
+        "tehtävä",
+        3
+      ],
+      [
+        "taloudellinen",
+        3
+      ],
+      [
+        "oleva",
+        3
+      ],
+      [
+        "erikoinen",
+        3
+      ],
+      [
+        "hyvä",
+        3
+      ],
+      [
+        "uusi",
+        2
+      ],
+      [
+        "rauhallinen",
+        2
+      ],
+      [
+        "vakava",
+        2
+      ],
+      [
+        "tasapuolinen",
+        2
+      ],
+      [
+        "tärkeä",
+        2
+      ]
+    ],
+    "_builder_count": 7,
+    "_hospice_count": 3,
+    "_intent_count": 6,
+    "_mechanism_count": 0,
+    "_procrastination_count": 0
+  },
+  {
+    "number": 18,
+    "name": "Kallio_III",
+    "year": 1929,
+    "total_tokens": 234,
+    "n_verbs": 43,
+    "n_nouns": 97,
+    "n_adjs": 38,
+    "n_passive": 1,
+    "passive_ratio": 0.023255813953488372,
+    "noun_verb_ratio": 2.255813953488372,
+    "adj_per_10k": 1623.931623931624,
+    "verb_per_10k": 1837.6068376068376,
+    "noun_per_10k": 4145.2991452991455,
+    "procrastination_per_10k": 0.0,
+    "procrastination_passive_per_10k": 0.0,
+    "builder_per_10k": 85.47008547008548,
+    "hospice_per_10k": 42.73504273504274,
+    "builder_hospice_ratio": 2.0,
+    "intent_per_10k": 256.4102564102564,
+    "mechanism_per_10k": 42.73504273504274,
+    "intent_mechanism_ratio": 6.0,
+    "hallitus_subject_per_10k": 384.61538461538464,
+    "unique_verb_lemmas": 31,
+    "unique_noun_lemmas": 63,
+    "top_verbs": [
+      [
+        "olla",
+        4
+      ],
+      [
+        "lujittaa",
+        2
+      ],
+      [
+        "pitää",
+        2
+      ],
+      [
+        "tukea",
+        2
+      ],
+      [
+        "omistaa",
+        2
+      ],
+      [
+        "tulla",
+        2
+      ],
+      [
+        "edistää",
+        2
+      ],
+      [
+        "kehittää",
+        2
+      ],
+      [
+        "pyrkiä",
+        2
+      ],
+      [
+        "noudattaa",
+        2
+      ],
+      [
+        "katsoa",
+        1
+      ],
+      [
+        "vaatia",
+        1
+      ],
+      [
+        "hävittää",
+        1
+      ],
+      [
+        "vastata",
+        1
+      ],
+      [
+        "tukahduttaa",
+        1
+      ],
+      [
+        "rajoittaa",
+        1
+      ],
+      [
+        "käydä",
+        1
+      ],
+      [
+        "esiintyä",
+        1
+      ],
+      [
+        "juurruttaa",
+        1
+      ],
+      [
+        "toimia",
+        1
+      ]
+    ],
+    "top_adjs": [
+      [
+        "isänmaallinen",
+        4
+      ],
+      [
+        "tärkeä",
+        2
+      ],
+      [
+        "tehtävä",
+        2
+      ],
+      [
+        "maanpetoksellinen",
+        2
+      ],
+      [
+        "tarpeellinen",
+        2
+      ],
+      [
+        "yleinen",
+        1
+      ],
+      [
+        "ryhtyvä",
+        1
+      ],
+      [
+        "vallitseva",
+        1
+      ],
+      [
+        "tarkoittava",
+        1
+      ],
+      [
+        "suunnattu",
+        1
+      ]
+    ],
+    "_builder_count": 2,
+    "_hospice_count": 1,
+    "_intent_count": 6,
+    "_mechanism_count": 1,
+    "_procrastination_count": 0
+  },
+  {
+    "number": 19,
+    "name": "Svinhufvud_II",
+    "year": 1930,
+    "total_tokens": 460,
+    "n_verbs": 79,
+    "n_nouns": 188,
+    "n_adjs": 71,
+    "n_passive": 7,
+    "passive_ratio": 0.08860759493670886,
+    "noun_verb_ratio": 2.3797468354430378,
+    "adj_per_10k": 1543.4782608695652,
+    "verb_per_10k": 1717.3913043478262,
+    "noun_per_10k": 4086.9565217391305,
+    "procrastination_per_10k": 0.0,
+    "procrastination_passive_per_10k": 0.0,
+    "builder_per_10k": 43.47826086956522,
+    "hospice_per_10k": 43.47826086956522,
+    "builder_hospice_ratio": 1.0,
+    "intent_per_10k": 21.73913043478261,
+    "mechanism_per_10k": 65.21739130434783,
+    "intent_mechanism_ratio": 0.3333333333333333,
+    "hallitus_subject_per_10k": 152.17391304347828,
+    "unique_verb_lemmas": 40,
+    "unique_noun_lemmas": 110,
+    "top_verbs": [
+      [
+        "olla",
+        25
+      ],
+      [
+        "voida",
+        6
+      ],
+      [
+        "supistaa",
+        3
+      ],
+      [
+        "vaatia",
+        3
+      ],
+      [
+        "saada",
+        3
+      ],
+      [
+        "ryhtyä",
+        2
+      ],
+      [
+        "jatkua",
+        2
+      ],
+      [
+        "voittaa",
+        2
+      ],
+      [
+        "entistää",
+        2
+      ],
+      [
+        "suorittaa",
+        1
+      ],
+      [
+        "painaa",
+        1
+      ],
+      [
+        "pysyttää",
+        1
+      ],
+      [
+        "tuntua",
+        1
+      ],
+      [
+        "helpottaa",
+        1
+      ],
+      [
+        "mukautua",
+        1
+      ],
+      [
+        "korjautua",
+        1
+      ],
+      [
+        "selviytyä",
+        1
+      ],
+      [
+        "riippua",
+        1
+      ],
+      [
+        "luoda",
+        1
+      ],
+      [
+        "parantaa",
+        1
+      ]
+    ],
+    "top_adjs": [
+      [
+        "raskas",
+        4
+      ],
+      [
+        "tehtävä",
+        3
+      ],
+      [
+        "julkinen",
+        3
+      ],
+      [
+        "yleinen",
+        2
+      ],
+      [
+        "eri",
+        2
+      ],
+      [
+        "tuotannollinen",
+        2
+      ],
+      [
+        "välttämätön",
+        2
+      ],
+      [
+        "sisäinen",
+        2
+      ],
+      [
+        "toimiva",
+        2
+      ],
+      [
+        "luottamuksellinen",
+        2
+      ]
+    ],
+    "_builder_count": 2,
+    "_hospice_count": 2,
+    "_intent_count": 1,
+    "_mechanism_count": 3,
+    "_procrastination_count": 0
+  },
+  {
+    "number": 20,
+    "name": "Sunila_II",
+    "year": 1931,
+    "total_tokens": 269,
+    "n_verbs": 56,
+    "n_nouns": 96,
+    "n_adjs": 39,
+    "n_passive": 1,
+    "passive_ratio": 0.017857142857142856,
+    "noun_verb_ratio": 1.7142857142857142,
+    "adj_per_10k": 1449.814126394052,
+    "verb_per_10k": 2081.7843866171006,
+    "noun_per_10k": 3568.7732342007434,
+    "procrastination_per_10k": 0.0,
+    "procrastination_passive_per_10k": 0.0,
+    "builder_per_10k": 111.52416356877323,
+    "hospice_per_10k": 185.8736059479554,
+    "builder_hospice_ratio": 0.6,
+    "intent_per_10k": 148.6988847583643,
+    "mechanism_per_10k": 0.0,
+    "intent_mechanism_ratio": Infinity,
+    "hallitus_subject_per_10k": 297.3977695167286,
+    "unique_verb_lemmas": 39,
+    "unique_noun_lemmas": 64,
+    "top_verbs": [
+      [
+        "olla",
+        10
+      ],
+      [
+        "tulla",
+        4
+      ],
+      [
+        "vahvistaa",
+        2
+      ],
+      [
+        "pysyä",
+        2
+      ],
+      [
+        "katsoa",
+        2
+      ],
+      [
+        "elää",
+        2
+      ],
+      [
+        "ylläpitää",
+        2
+      ],
+      [
+        "toivoa",
+        1
+      ],
+      [
+        "oivaltaa",
+        1
+      ],
+      [
+        "ryhtyä",
+        1
+      ],
+      [
+        "suorittaa",
+        1
+      ],
+      [
+        "pyrkiä",
+        1
+      ],
+      [
+        "unohtaa",
+        1
+      ],
+      [
+        "säilyttää",
+        1
+      ],
+      [
+        "saavuttaa",
+        1
+      ],
+      [
+        "aloittaa",
+        1
+      ],
+      [
+        "valvoa",
+        1
+      ],
+      [
+        "onnistua",
+        1
+      ],
+      [
+        "vakaannuttaa",
+        1
+      ],
+      [
+        "torjua",
+        1
+      ]
+    ],
+    "top_adjs": [
+      [
+        "taloudellinen",
+        5
+      ],
+      [
+        "tehtävä",
+        2
+      ],
+      [
+        "yleinen",
+        1
+      ],
+      [
+        "vaikea",
+        1
+      ],
+      [
+        "elävä",
+        1
+      ],
+      [
+        "uskottu",
+        1
+      ],
+      [
+        "inhimillinen",
+        1
+      ],
+      [
+        "jatkuva",
+        1
+      ],
+      [
+        "mahdoton",
+        1
+      ],
+      [
+        "päättävä",
+        1
+      ]
+    ],
+    "_builder_count": 3,
+    "_hospice_count": 5,
+    "_intent_count": 4,
+    "_mechanism_count": 0,
+    "_procrastination_count": 0
+  },
+  {
+    "number": 21,
+    "name": "Kivimäki",
+    "year": 1932,
+    "total_tokens": 551,
+    "n_verbs": 107,
+    "n_nouns": 245,
+    "n_adjs": 78,
+    "n_passive": 6,
+    "passive_ratio": 0.056074766355140186,
+    "noun_verb_ratio": 2.289719626168224,
+    "adj_per_10k": 1415.6079854809436,
+    "verb_per_10k": 1941.9237749546278,
+    "noun_per_10k": 4446.460980036298,
+    "procrastination_per_10k": 18.148820326678766,
+    "procrastination_passive_per_10k": 0.0,
+    "builder_per_10k": 145.19056261343013,
+    "hospice_per_10k": 127.04174228675136,
+    "builder_hospice_ratio": 1.1428571428571428,
+    "intent_per_10k": 181.48820326678768,
+    "mechanism_per_10k": 0.0,
+    "intent_mechanism_ratio": Infinity,
+    "hallitus_subject_per_10k": 381.1252268602541,
+    "unique_verb_lemmas": 56,
+    "unique_noun_lemmas": 157,
+    "top_verbs": [
+      [
+        "tulla",
+        15
+      ],
+      [
+        "olla",
+        10
+      ],
+      [
+        "kehittää",
+        4
+      ],
+      [
+        "pyrkiä",
+        4
+      ],
+      [
+        "jatkaa",
+        3
+      ],
+      [
+        "voida",
+        3
+      ],
+      [
+        "sallia",
+        3
+      ],
+      [
+        "tukea",
+        3
+      ],
+      [
+        "ryhtyä",
+        2
+      ],
+      [
+        "lujittaa",
+        2
+      ],
+      [
+        "seurata",
+        2
+      ],
+      [
+        "ylläpitää",
+        2
+      ],
+      [
+        "työskennellä",
+        2
+      ],
+      [
+        "toteuttaa",
+        2
+      ],
+      [
+        "vaatia",
+        2
+      ],
+      [
+        "toivoa",
+        2
+      ],
+      [
+        "helpottaa",
+        2
+      ],
+      [
+        "huojentaa",
+        2
+      ],
+      [
+        "lieventää",
+        2
+      ],
+      [
+        "pitää",
+        2
+      ]
+    ],
+    "top_adjs": [
+      [
+        "hyvä",
+        4
+      ],
+      [
+        "tärkeä",
+        3
+      ],
+      [
+        "vähävarainen",
+        3
+      ],
+      [
+        "yhteiskunnallinen",
+        2
+      ],
+      [
+        "uusi",
+        2
+      ],
+      [
+        "tehokas",
+        2
+      ],
+      [
+        "tehtävä",
+        2
+      ],
+      [
+        "mahdollinen",
+        2
+      ],
+      [
+        "vastaava",
+        2
+      ],
+      [
+        "taloudellinen",
+        2
+      ]
+    ],
+    "_builder_count": 8,
+    "_hospice_count": 7,
+    "_intent_count": 10,
+    "_mechanism_count": 0,
+    "_procrastination_count": 1
+  },
+  {
+    "number": 22,
+    "name": "Kallio_IV",
+    "year": 1936,
+    "total_tokens": 845,
+    "n_verbs": 151,
+    "n_nouns": 349,
+    "n_adjs": 184,
+    "n_passive": 6,
+    "passive_ratio": 0.039735099337748346,
+    "noun_verb_ratio": 2.3112582781456954,
+    "adj_per_10k": 2177.5147928994083,
+    "verb_per_10k": 1786.98224852071,
+    "noun_per_10k": 4130.177514792899,
+    "procrastination_per_10k": 0.0,
+    "procrastination_passive_per_10k": 0.0,
+    "builder_per_10k": 142.01183431952663,
+    "hospice_per_10k": 71.00591715976331,
+    "builder_hospice_ratio": 2.0,
+    "intent_per_10k": 130.17751479289942,
+    "mechanism_per_10k": 0.0,
+    "intent_mechanism_ratio": Infinity,
+    "hallitus_subject_per_10k": 59.171597633136095,
+    "unique_verb_lemmas": 54,
+    "unique_noun_lemmas": 227,
+    "top_verbs": [
+      [
+        "olla",
+        52
+      ],
+      [
+        "tulla",
+        7
+      ],
+      [
+        "kehittää",
+        7
+      ],
+      [
+        "parantaa",
+        6
+      ],
+      [
+        "voida",
+        4
+      ],
+      [
+        "helpottaa",
+        4
+      ],
+      [
+        "lujittaa",
+        3
+      ],
+      [
+        "tehostaa",
+        3
+      ],
+      [
+        "pitää",
+        3
+      ],
+      [
+        "toteuttaa",
+        3
+      ],
+      [
+        "elää",
+        3
+      ],
+      [
+        "ryhtyä",
+        2
+      ],
+      [
+        "turvata",
+        2
+      ],
+      [
+        "vahvistaa",
+        2
+      ],
+      [
+        "kiinnittää",
+        2
+      ],
+      [
+        "vastata",
+        2
+      ],
+      [
+        "sallia",
+        2
+      ],
+      [
+        "kohottaa",
+        2
+      ],
+      [
+        "pyrkiä",
+        2
+      ],
+      [
+        "rakentaa",
+        2
+      ]
+    ],
+    "top_adjs": [
+      [
+        "tärkeä",
+        6
+      ],
+      [
+        "jatkuva",
+        6
+      ],
+      [
+        "tarpeellinen",
+        6
+      ],
+      [
+        "yleinen",
+        5
+      ],
+      [
+        "pyrittävä",
+        5
+      ],
+      [
+        "oleva",
+        5
+      ],
+      [
+        "taloudellinen",
+        5
+      ],
+      [
+        "tehokas",
+        5
+      ],
+      [
+        "vähäväkinen",
+        4
+      ],
+      [
+        "tehtävä",
+        4
+      ]
+    ],
+    "_builder_count": 12,
+    "_hospice_count": 6,
+    "_intent_count": 11,
+    "_mechanism_count": 0,
+    "_procrastination_count": 0
+  },
+  {
+    "number": 24,
+    "name": "Ryti",
+    "year": 1939,
+    "total_tokens": 575,
+    "n_verbs": 90,
+    "n_nouns": 221,
+    "n_adjs": 93,
+    "n_passive": 6,
+    "passive_ratio": 0.06666666666666667,
+    "noun_verb_ratio": 2.4555555555555557,
+    "adj_per_10k": 1617.391304347826,
+    "verb_per_10k": 1565.217391304348,
+    "noun_per_10k": 3843.478260869565,
+    "procrastination_per_10k": 0.0,
+    "procrastination_passive_per_10k": 0.0,
+    "builder_per_10k": 52.173913043478265,
+    "hospice_per_10k": 34.78260869565217,
+    "builder_hospice_ratio": 1.5,
+    "intent_per_10k": 69.56521739130434,
+    "mechanism_per_10k": 0.0,
+    "intent_mechanism_ratio": Infinity,
+    "hallitus_subject_per_10k": 17.391304347826086,
+    "unique_verb_lemmas": 46,
+    "unique_noun_lemmas": 150,
+    "top_verbs": [
+      [
+        "olla",
+        30
+      ],
+      [
+        "voida",
+        5
+      ],
+      [
+        "vaatia",
+        4
+      ],
+      [
+        "tulla",
+        3
+      ],
+      [
+        "tehdä",
+        3
+      ],
+      [
+        "elää",
+        2
+      ],
+      [
+        "saada",
+        2
+      ],
+      [
+        "pystyä",
+        2
+      ],
+      [
+        "rakentaa",
+        2
+      ],
+      [
+        "katsoa",
+        1
+      ],
+      [
+        "saattaa",
+        1
+      ],
+      [
+        "luoda",
+        1
+      ],
+      [
+        "suorittaa",
+        1
+      ],
+      [
+        "pyrkiä",
+        1
+      ],
+      [
+        "ylläpitää",
+        1
+      ],
+      [
+        "vakaannuttaa",
+        1
+      ],
+      [
+        "varmentaa",
+        1
+      ],
+      [
+        "edistää",
+        1
+      ],
+      [
+        "tarjota",
+        1
+      ],
+      [
+        "auttaa",
+        1
+      ]
+    ],
+    "top_adjs": [
+      [
+        "uusi",
+        8
+      ],
+      [
+        "menettänyt",
+        5
+      ],
+      [
+        "nopea",
+        4
+      ],
+      [
+        "tärkeä",
+        3
+      ],
+      [
+        "tehtävä",
+        2
+      ],
+      [
+        "kansainvälinen",
+        2
+      ],
+      [
+        "rakennettava",
+        2
+      ],
+      [
+        "saatava",
+        2
+      ],
+      [
+        "hyödyllinen",
+        2
+      ],
+      [
+        "mahdollinen",
+        2
+      ]
+    ],
+    "_builder_count": 3,
+    "_hospice_count": 2,
+    "_intent_count": 4,
+    "_mechanism_count": 0,
+    "_procrastination_count": 0
+  },
+  {
+    "number": 30,
+    "name": "Pekkala",
+    "year": 1946,
+    "total_tokens": 535,
+    "n_verbs": 87,
+    "n_nouns": 237,
+    "n_adjs": 86,
+    "n_passive": 3,
+    "passive_ratio": 0.034482758620689655,
+    "noun_verb_ratio": 2.7241379310344827,
+    "adj_per_10k": 1607.4766355140189,
+    "verb_per_10k": 1626.1682242990655,
+    "noun_per_10k": 4429.906542056075,
+    "procrastination_per_10k": 0.0,
+    "procrastination_passive_per_10k": 0.0,
+    "builder_per_10k": 37.38317757009346,
+    "hospice_per_10k": 112.14953271028037,
+    "builder_hospice_ratio": 0.3333333333333333,
+    "intent_per_10k": 18.69158878504673,
+    "mechanism_per_10k": 37.38317757009346,
+    "intent_mechanism_ratio": 0.5,
+    "hallitus_subject_per_10k": 186.91588785046727,
+    "unique_verb_lemmas": 52,
+    "unique_noun_lemmas": 143,
+    "top_verbs": [
+      [
+        "olla",
+        20
+      ],
+      [
+        "voida",
+        4
+      ],
+      [
+        "tulla",
+        3
+      ],
+      [
+        "noudattaa",
+        3
+      ],
+      [
+        "järjestää",
+        3
+      ],
+      [
+        "taata",
+        2
+      ],
+      [
+        "tehdä",
+        2
+      ],
+      [
+        "lujittaa",
+        2
+      ],
+      [
+        "täyttää",
+        2
+      ],
+      [
+        "poistaa",
+        2
+      ],
+      [
+        "elvyttää",
+        2
+      ],
+      [
+        "turvata",
+        2
+      ],
+      [
+        "hoitaa",
+        1
+      ],
+      [
+        "edustaa",
+        1
+      ],
+      [
+        "ilmaista",
+        1
+      ],
+      [
+        "irrottautua",
+        1
+      ],
+      [
+        "tahtoa",
+        1
+      ],
+      [
+        "haluta",
+        1
+      ],
+      [
+        "jatkaa",
+        1
+      ],
+      [
+        "viitoittaa",
+        1
+      ]
+    ],
+    "top_adjs": [
+      [
+        "tehtävä",
+        5
+      ],
+      [
+        "mahdollinen",
+        4
+      ],
+      [
+        "tärkeä",
+        3
+      ],
+      [
+        "oleva",
+        3
+      ],
+      [
+        "välttämätön",
+        3
+      ],
+      [
+        "kuuluva",
+        2
+      ],
+      [
+        "uusi",
+        2
+      ],
+      [
+        "selvä",
+        2
+      ],
+      [
+        "voitava",
+        2
+      ],
+      [
+        "nopea",
+        2
+      ]
+    ],
+    "_builder_count": 2,
+    "_hospice_count": 6,
+    "_intent_count": 1,
+    "_mechanism_count": 2,
+    "_procrastination_count": 0
+  },
+  {
+    "number": 31,
+    "name": "Fagerholm",
+    "year": 1948,
+    "total_tokens": 502,
+    "n_verbs": 83,
+    "n_nouns": 202,
+    "n_adjs": 75,
+    "n_passive": 6,
+    "passive_ratio": 0.07228915662650602,
+    "noun_verb_ratio": 2.433734939759036,
+    "adj_per_10k": 1494.0239043824702,
+    "verb_per_10k": 1653.3864541832668,
+    "noun_per_10k": 4023.9043824701193,
+    "procrastination_per_10k": 0.0,
+    "procrastination_passive_per_10k": 0.0,
+    "builder_per_10k": 19.9203187250996,
+    "hospice_per_10k": 59.7609561752988,
+    "builder_hospice_ratio": 0.3333333333333333,
+    "intent_per_10k": 59.7609561752988,
+    "mechanism_per_10k": 39.8406374501992,
+    "intent_mechanism_ratio": 1.5,
+    "hallitus_subject_per_10k": 99.60159362549801,
+    "unique_verb_lemmas": 47,
+    "unique_noun_lemmas": 130,
+    "top_verbs": [
+      [
+        "olla",
+        25
+      ],
+      [
+        "tulla",
+        6
+      ],
+      [
+        "hoitaa",
+        2
+      ],
+      [
+        "jatkaa",
+        2
+      ],
+      [
+        "suorittaa",
+        2
+      ],
+      [
+        "ryhtyä",
+        2
+      ],
+      [
+        "lujittaa",
+        2
+      ],
+      [
+        "poistaa",
+        2
+      ],
+      [
+        "korjata",
+        2
+      ],
+      [
+        "pyrkiä",
+        1
+      ],
+      [
+        "valita",
+        1
+      ],
+      [
+        "todeta",
+        1
+      ],
+      [
+        "tahtoa",
+        1
+      ],
+      [
+        "osoittaa",
+        1
+      ],
+      [
+        "hyväksyä",
+        1
+      ],
+      [
+        "voida",
+        1
+      ],
+      [
+        "tulkita",
+        1
+      ],
+      [
+        "täyttää",
+        1
+      ],
+      [
+        "kehittää",
+        1
+      ],
+      [
+        "saavuttaa",
+        1
+      ]
+    ],
+    "top_adjs": [
+      [
+        "tehtävä",
+        7
+      ],
+      [
+        "oleva",
+        3
+      ],
+      [
+        "tarkka",
+        2
+      ],
+      [
+        "mahdollinen",
+        2
+      ],
+      [
+        "julkinen",
+        2
+      ],
+      [
+        "tukala",
+        2
+      ],
+      [
+        "pyrittävä",
+        2
+      ],
+      [
+        "kuuluva",
+        1
+      ],
+      [
+        "eronnut",
+        1
+      ],
+      [
+        "hallittu",
+        1
+      ]
+    ],
+    "_builder_count": 1,
+    "_hospice_count": 3,
+    "_intent_count": 3,
+    "_mechanism_count": 2,
+    "_procrastination_count": 0
+  },
+  {
+    "number": 32,
+    "name": "Fagerholm_II",
+    "year": 1948,
+    "total_tokens": 656,
+    "n_verbs": 111,
+    "n_nouns": 271,
+    "n_adjs": 118,
+    "n_passive": 4,
+    "passive_ratio": 0.036036036036036036,
+    "noun_verb_ratio": 2.4414414414414414,
+    "adj_per_10k": 1798.780487804878,
+    "verb_per_10k": 1692.0731707317075,
+    "noun_per_10k": 4131.09756097561,
+    "procrastination_per_10k": 0.0,
+    "procrastination_passive_per_10k": 0.0,
+    "builder_per_10k": 121.95121951219512,
+    "hospice_per_10k": 91.46341463414633,
+    "builder_hospice_ratio": 1.3333333333333333,
+    "intent_per_10k": 167.6829268292683,
+    "mechanism_per_10k": 60.97560975609756,
+    "intent_mechanism_ratio": 2.75,
+    "hallitus_subject_per_10k": 198.1707317073171,
+    "unique_verb_lemmas": 52,
+    "unique_noun_lemmas": 176,
+    "top_verbs": [
+      [
+        "olla",
+        26
+      ],
+      [
+        "tulla",
+        7
+      ],
+      [
+        "kehittää",
+        6
+      ],
+      [
+        "pyrkiä",
+        5
+      ],
+      [
+        "lujittaa",
+        3
+      ],
+      [
+        "kohottaa",
+        3
+      ],
+      [
+        "elää",
+        3
+      ],
+      [
+        "parantaa",
+        3
+      ],
+      [
+        "poistaa",
+        3
+      ],
+      [
+        "koskea",
+        3
+      ],
+      [
+        "hoitaa",
+        2
+      ],
+      [
+        "jatkaa",
+        2
+      ],
+      [
+        "turvata",
+        2
+      ],
+      [
+        "nähdä",
+        2
+      ],
+      [
+        "osoittautua",
+        2
+      ],
+      [
+        "pitää",
+        2
+      ],
+      [
+        "elvyttää",
+        2
+      ],
+      [
+        "ottaa",
+        1
+      ],
+      [
+        "pysyttää",
+        1
+      ],
+      [
+        "ehkäistä",
+        1
+      ]
+    ],
+    "top_adjs": [
+      [
+        "tehtävä",
+        5
+      ],
+      [
+        "taloudellinen",
+        5
+      ],
+      [
+        "oleva",
+        4
+      ],
+      [
+        "tärkeä",
+        3
+      ],
+      [
+        "kansanvaltainen",
+        3
+      ],
+      [
+        "välttämätön",
+        3
+      ],
+      [
+        "uusi",
+        3
+      ],
+      [
+        "jatkuva",
+        2
+      ],
+      [
+        "luottamuksellinen",
+        2
+      ],
+      [
+        "kiinnitettävä",
+        2
+      ]
+    ],
+    "_builder_count": 8,
+    "_hospice_count": 6,
+    "_intent_count": 11,
+    "_mechanism_count": 4,
+    "_procrastination_count": 0
+  },
+  {
+    "number": 33,
+    "name": "Kekkonen",
+    "year": 1950,
+    "total_tokens": 331,
+    "n_verbs": 51,
+    "n_nouns": 157,
+    "n_adjs": 45,
+    "n_passive": 4,
+    "passive_ratio": 0.0784313725490196,
+    "noun_verb_ratio": 3.0784313725490198,
+    "adj_per_10k": 1359.5166163141994,
+    "verb_per_10k": 1540.785498489426,
+    "noun_per_10k": 4743.202416918429,
+    "procrastination_per_10k": 0.0,
+    "procrastination_passive_per_10k": 0.0,
+    "builder_per_10k": 30.211480362537763,
+    "hospice_per_10k": 120.84592145015105,
+    "builder_hospice_ratio": 0.25,
+    "intent_per_10k": 271.9033232628399,
+    "mechanism_per_10k": 60.42296072507553,
+    "intent_mechanism_ratio": 4.5,
+    "hallitus_subject_per_10k": 151.05740181268882,
+    "unique_verb_lemmas": 28,
+    "unique_noun_lemmas": 110,
+    "top_verbs": [
+      [
+        "olla",
+        12
+      ],
+      [
+        "turvata",
+        4
+      ],
+      [
+        "pyrkiä",
+        3
+      ],
+      [
+        "parantaa",
+        3
+      ],
+      [
+        "pitää",
+        3
+      ],
+      [
+        "edistää",
+        2
+      ],
+      [
+        "tervehdyttää",
+        2
+      ],
+      [
+        "supistaa",
+        2
+      ],
+      [
+        "kehittää",
+        1
+      ],
+      [
+        "syventää",
+        1
+      ],
+      [
+        "tahtoa",
+        1
+      ],
+      [
+        "jakaa",
+        1
+      ],
+      [
+        "vakauttaa",
+        1
+      ],
+      [
+        "vähentää",
+        1
+      ],
+      [
+        "kiinnittää",
+        1
+      ],
+      [
+        "hoitaa",
+        1
+      ],
+      [
+        "tulla",
+        1
+      ],
+      [
+        "lähteä",
+        1
+      ],
+      [
+        "saada",
+        1
+      ],
+      [
+        "päästää",
+        1
+      ]
+    ],
+    "top_adjs": [
+      [
+        "pyrittävä",
+        3
+      ],
+      [
+        "ystävällinen",
+        1
+      ],
+      [
+        "taloudellinen",
+        1
+      ],
+      [
+        "sivistyksellinen",
+        1
+      ],
+      [
+        "kansanvaltainen",
+        1
+      ],
+      [
+        "demokraattinen",
+        1
+      ],
+      [
+        "eri",
+        1
+      ],
+      [
+        "sosiaalinen",
+        1
+      ],
+      [
+        "tärkeä",
+        1
+      ],
+      [
+        "yleinen",
+        1
+      ]
+    ],
+    "_builder_count": 1,
+    "_hospice_count": 4,
+    "_intent_count": 9,
+    "_mechanism_count": 2,
+    "_procrastination_count": 0
+  },
+  {
+    "number": 34,
+    "name": "Kekkonen_I_2",
+    "year": 1951,
+    "total_tokens": 353,
+    "n_verbs": 52,
+    "n_nouns": 179,
+    "n_adjs": 35,
+    "n_passive": 3,
+    "passive_ratio": 0.057692307692307696,
+    "noun_verb_ratio": 3.4423076923076925,
+    "adj_per_10k": 991.5014164305949,
+    "verb_per_10k": 1473.0878186968837,
+    "noun_per_10k": 5070.821529745042,
+    "procrastination_per_10k": 0.0,
+    "procrastination_passive_per_10k": 0.0,
+    "builder_per_10k": 84.985835694051,
+    "hospice_per_10k": 113.31444759206799,
+    "builder_hospice_ratio": 0.75,
+    "intent_per_10k": 169.971671388102,
+    "mechanism_per_10k": 0.0,
+    "intent_mechanism_ratio": Infinity,
+    "hallitus_subject_per_10k": 339.943342776204,
+    "unique_verb_lemmas": 39,
+    "unique_noun_lemmas": 123,
+    "top_verbs": [
+      [
+        "olla",
+        5
+      ],
+      [
+        "tulla",
+        3
+      ],
+      [
+        "kehittää",
+        2
+      ],
+      [
+        "pyrkiä",
+        2
+      ],
+      [
+        "huolehtia",
+        2
+      ],
+      [
+        "pitää",
+        2
+      ],
+      [
+        "myöntää",
+        2
+      ],
+      [
+        "vastata",
+        2
+      ],
+      [
+        "turvata",
+        2
+      ],
+      [
+        "jatkaa",
+        1
+      ],
+      [
+        "tahtoa",
+        1
+      ],
+      [
+        "edistää",
+        1
+      ],
+      [
+        "säilyä",
+        1
+      ],
+      [
+        "rakentaa",
+        1
+      ],
+      [
+        "korostaa",
+        1
+      ],
+      [
+        "palauttaa",
+        1
+      ],
+      [
+        "tarttua",
+        1
+      ],
+      [
+        "ylläpitää",
+        1
+      ],
+      [
+        "aiheuttaa",
+        1
+      ],
+      [
+        "välttyä",
+        1
+      ]
+    ],
+    "top_adjs": [
+      [
+        "hyvä",
+        2
+      ],
+      [
+        "eri",
+        2
+      ],
+      [
+        "tärkeä",
+        2
+      ],
+      [
+        "sosiaalinen",
+        2
+      ],
+      [
+        "ystävällinen",
+        1
+      ],
+      [
+        "solmittu",
+        1
+      ],
+      [
+        "kansanvaltainen",
+        1
+      ],
+      [
+        "tehtävä",
+        1
+      ],
+      [
+        "päättävä",
+        1
+      ],
+      [
+        "aiheeton",
+        1
+      ]
+    ],
+    "_builder_count": 3,
+    "_hospice_count": 4,
+    "_intent_count": 6,
+    "_mechanism_count": 0,
+    "_procrastination_count": 0
+  },
+  {
+    "number": 35,
+    "name": "Kekkonen_II",
+    "year": 1951,
+    "total_tokens": 499,
+    "n_verbs": 92,
+    "n_nouns": 221,
+    "n_adjs": 67,
+    "n_passive": 21,
+    "passive_ratio": 0.22826086956521738,
+    "noun_verb_ratio": 2.402173913043478,
+    "adj_per_10k": 1342.685370741483,
+    "verb_per_10k": 1843.687374749499,
+    "noun_per_10k": 4428.857715430861,
+    "procrastination_per_10k": 0.0,
+    "procrastination_passive_per_10k": 0.0,
+    "builder_per_10k": 100.20040080160321,
+    "hospice_per_10k": 100.20040080160321,
+    "builder_hospice_ratio": 1.0,
+    "intent_per_10k": 160.3206412825651,
+    "mechanism_per_10k": 160.3206412825651,
+    "intent_mechanism_ratio": 1.0,
+    "hallitus_subject_per_10k": 300.6012024048096,
+    "unique_verb_lemmas": 60,
+    "unique_noun_lemmas": 153,
+    "top_verbs": [
+      [
+        "olla",
+        7
+      ],
+      [
+        "tulla",
+        5
+      ],
+      [
+        "voida",
+        5
+      ],
+      [
+        "alentaa",
+        4
+      ],
+      [
+        "kehittää",
+        3
+      ],
+      [
+        "pitää",
+        3
+      ],
+      [
+        "edistää",
+        3
+      ],
+      [
+        "saattaa",
+        3
+      ],
+      [
+        "vakauttaa",
+        3
+      ],
+      [
+        "säilyttää",
+        2
+      ],
+      [
+        "pyrkiä",
+        2
+      ],
+      [
+        "turvata",
+        2
+      ],
+      [
+        "supistaa",
+        2
+      ],
+      [
+        "lisätä",
+        2
+      ],
+      [
+        "huolehtia",
+        1
+      ],
+      [
+        "lujittaa",
+        1
+      ],
+      [
+        "tahtoa",
+        1
+      ],
+      [
+        "pysyttää",
+        1
+      ],
+      [
+        "noudattaa",
+        1
+      ],
+      [
+        "keskittyä",
+        1
+      ]
+    ],
+    "top_adjs": [
+      [
+        "eri",
+        4
+      ],
+      [
+        "hyvä",
+        3
+      ],
+      [
+        "tärkeä",
+        3
+      ],
+      [
+        "erityinen",
+        2
+      ],
+      [
+        "kestävä",
+        2
+      ],
+      [
+        "sisäinen",
+        2
+      ],
+      [
+        "tasapuolinen",
+        2
+      ],
+      [
+        "jatkuva",
+        2
+      ],
+      [
+        "edullinen",
+        2
+      ],
+      [
+        "mahdollinen",
+        2
+      ]
+    ],
+    "_builder_count": 5,
+    "_hospice_count": 5,
+    "_intent_count": 8,
+    "_mechanism_count": 8,
+    "_procrastination_count": 0
+  },
+  {
+    "number": 36,
+    "name": "Kekkonen_III",
+    "year": 1952,
+    "total_tokens": 308,
+    "n_verbs": 46,
+    "n_nouns": 144,
+    "n_adjs": 43,
+    "n_passive": 4,
+    "passive_ratio": 0.08695652173913043,
+    "noun_verb_ratio": 3.130434782608696,
+    "adj_per_10k": 1396.103896103896,
+    "verb_per_10k": 1493.5064935064934,
+    "noun_per_10k": 4675.324675324675,
+    "procrastination_per_10k": 0.0,
+    "procrastination_passive_per_10k": 0.0,
+    "builder_per_10k": 64.93506493506494,
+    "hospice_per_10k": 64.93506493506494,
+    "builder_hospice_ratio": 1.0,
+    "intent_per_10k": 64.93506493506494,
+    "mechanism_per_10k": 32.46753246753247,
+    "intent_mechanism_ratio": 2.0,
+    "hallitus_subject_per_10k": 97.4025974025974,
+    "unique_verb_lemmas": 33,
+    "unique_noun_lemmas": 90,
+    "top_verbs": [
+      [
+        "olla",
+        10
+      ],
+      [
+        "saattaa",
+        2
+      ],
+      [
+        "ryhtyä",
+        2
+      ],
+      [
+        "voida",
+        2
+      ],
+      [
+        "voittaa",
+        2
+      ],
+      [
+        "noudattaa",
+        1
+      ],
+      [
+        "tinkiä",
+        1
+      ],
+      [
+        "pyrkiä",
+        1
+      ],
+      [
+        "kehittää",
+        1
+      ],
+      [
+        "päättyä",
+        1
+      ],
+      [
+        "muodostua",
+        1
+      ],
+      [
+        "uhata",
+        1
+      ],
+      [
+        "pysähtyä",
+        1
+      ],
+      [
+        "kyetä",
+        1
+      ],
+      [
+        "jatkaa",
+        1
+      ],
+      [
+        "torjua",
+        1
+      ],
+      [
+        "turvata",
+        1
+      ],
+      [
+        "palauttaa",
+        1
+      ],
+      [
+        "tarjota",
+        1
+      ],
+      [
+        "luopua",
+        1
+      ]
+    ],
+    "top_adjs": [
+      [
+        "oleva",
+        4
+      ],
+      [
+        "käytettävä",
+        3
+      ],
+      [
+        "tehokas",
+        2
+      ],
+      [
+        "parannettava",
+        2
+      ],
+      [
+        "pyrittävä",
+        2
+      ],
+      [
+        "perinteellinen",
+        1
+      ],
+      [
+        "kansainvälinen",
+        1
+      ],
+      [
+        "luottamuksellinen",
+        1
+      ],
+      [
+        "ystävällinen",
+        1
+      ],
+      [
+        "poikkeuksellinen",
+        1
+      ]
+    ],
+    "_builder_count": 2,
+    "_hospice_count": 2,
+    "_intent_count": 2,
+    "_mechanism_count": 1,
+    "_procrastination_count": 0
+  },
+  {
+    "number": 37,
+    "name": "Tuomioja",
+    "year": 1953,
+    "total_tokens": 561,
+    "n_verbs": 109,
+    "n_nouns": 246,
+    "n_adjs": 90,
+    "n_passive": 11,
+    "passive_ratio": 0.10091743119266056,
+    "noun_verb_ratio": 2.256880733944954,
+    "adj_per_10k": 1604.2780748663101,
+    "verb_per_10k": 1942.9590017825312,
+    "noun_per_10k": 4385.026737967914,
+    "procrastination_per_10k": 0.0,
+    "procrastination_passive_per_10k": 0.0,
+    "builder_per_10k": 142.602495543672,
+    "hospice_per_10k": 106.951871657754,
+    "builder_hospice_ratio": 1.3333333333333333,
+    "intent_per_10k": 53.475935828877,
+    "mechanism_per_10k": 17.825311942959,
+    "intent_mechanism_ratio": 3.0,
+    "hallitus_subject_per_10k": 267.379679144385,
+    "unique_verb_lemmas": 63,
+    "unique_noun_lemmas": 155,
+    "top_verbs": [
+      [
+        "olla",
+        15
+      ],
+      [
+        "tulla",
+        7
+      ],
+      [
+        "pitää",
+        6
+      ],
+      [
+        "voida",
+        6
+      ],
+      [
+        "kehittää",
+        5
+      ],
+      [
+        "aikaansaada",
+        3
+      ],
+      [
+        "ylläpitää",
+        2
+      ],
+      [
+        "lujittaa",
+        2
+      ],
+      [
+        "entistää",
+        2
+      ],
+      [
+        "kiinnittää",
+        2
+      ],
+      [
+        "turvata",
+        2
+      ],
+      [
+        "järjestää",
+        2
+      ],
+      [
+        "toivoa",
+        2
+      ],
+      [
+        "edellyttää",
+        2
+      ],
+      [
+        "lieventää",
+        2
+      ],
+      [
+        "toteuttaa",
+        2
+      ],
+      [
+        "noudattaa",
+        1
+      ],
+      [
+        "tukea",
+        1
+      ],
+      [
+        "tahtoa",
+        1
+      ],
+      [
+        "pohjautua",
+        1
+      ]
+    ],
+    "top_adjs": [
+      [
+        "kansainvälinen",
+        4
+      ],
+      [
+        "taloudellinen",
+        4
+      ],
+      [
+        "pyrittävä",
+        4
+      ],
+      [
+        "tärkeä",
+        3
+      ],
+      [
+        "oleva",
+        3
+      ],
+      [
+        "saatava",
+        3
+      ],
+      [
+        "ystävällinen",
+        2
+      ],
+      [
+        "keskinäinen",
+        2
+      ],
+      [
+        "kaupallinen",
+        2
+      ],
+      [
+        "tehokas",
+        2
+      ]
+    ],
+    "_builder_count": 8,
+    "_hospice_count": 6,
+    "_intent_count": 3,
+    "_mechanism_count": 1,
+    "_procrastination_count": 0
+  },
+  {
+    "number": 38,
+    "name": "Törngren",
+    "year": 1954,
+    "total_tokens": 438,
+    "n_verbs": 74,
+    "n_nouns": 205,
+    "n_adjs": 65,
+    "n_passive": 3,
+    "passive_ratio": 0.04054054054054054,
+    "noun_verb_ratio": 2.77027027027027,
+    "adj_per_10k": 1484.0182648401826,
+    "verb_per_10k": 1689.497716894977,
+    "noun_per_10k": 4680.365296803653,
+    "procrastination_per_10k": 0.0,
+    "procrastination_passive_per_10k": 0.0,
+    "builder_per_10k": 114.15525114155251,
+    "hospice_per_10k": 114.15525114155251,
+    "builder_hospice_ratio": 1.0,
+    "intent_per_10k": 228.31050228310502,
+    "mechanism_per_10k": 91.32420091324201,
+    "intent_mechanism_ratio": 2.5,
+    "hallitus_subject_per_10k": 296.8036529680365,
+    "unique_verb_lemmas": 42,
+    "unique_noun_lemmas": 136,
+    "top_verbs": [
+      [
+        "olla",
+        12
+      ],
+      [
+        "noudattaa",
+        4
+      ],
+      [
+        "pyrkiä",
+        4
+      ],
+      [
+        "turvata",
+        4
+      ],
+      [
+        "kehittää",
+        4
+      ],
+      [
+        "poistaa",
+        3
+      ],
+      [
+        "lujittaa",
+        3
+      ],
+      [
+        "parantaa",
+        3
+      ],
+      [
+        "tahtoa",
+        2
+      ],
+      [
+        "ottaa",
+        2
+      ],
+      [
+        "kiinnittää",
+        2
+      ],
+      [
+        "vallita",
+        1
+      ],
+      [
+        "ylläpitää",
+        1
+      ],
+      [
+        "vaikuttaa",
+        1
+      ],
+      [
+        "edistää",
+        1
+      ],
+      [
+        "säilyä",
+        1
+      ],
+      [
+        "suhtautua",
+        1
+      ],
+      [
+        "haluta",
+        1
+      ],
+      [
+        "nojautua",
+        1
+      ],
+      [
+        "hoitaa",
+        1
+      ]
+    ],
+    "top_adjs": [
+      [
+        "sosiaalinen",
+        4
+      ],
+      [
+        "taloudellinen",
+        3
+      ],
+      [
+        "pyrittävä",
+        2
+      ],
+      [
+        "eri",
+        2
+      ],
+      [
+        "jatkuva",
+        2
+      ],
+      [
+        "riittävä",
+        2
+      ],
+      [
+        "erityinen",
+        2
+      ],
+      [
+        "kiinnitettävä",
+        2
+      ],
+      [
+        "eritty",
+        2
+      ],
+      [
+        "edistettävä",
+        2
+      ]
+    ],
+    "_builder_count": 5,
+    "_hospice_count": 5,
+    "_intent_count": 10,
+    "_mechanism_count": 4,
+    "_procrastination_count": 0
+  },
+  {
+    "number": 41,
+    "name": "Sukselainen",
+    "year": 1957,
+    "total_tokens": 836,
+    "n_verbs": 146,
+    "n_nouns": 363,
+    "n_adjs": 124,
+    "n_passive": 27,
+    "passive_ratio": 0.18493150684931506,
+    "noun_verb_ratio": 2.4863013698630136,
+    "adj_per_10k": 1483.2535885167463,
+    "verb_per_10k": 1746.4114832535884,
+    "noun_per_10k": 4342.105263157895,
+    "procrastination_per_10k": 0.0,
+    "procrastination_passive_per_10k": 0.0,
+    "builder_per_10k": 83.73205741626795,
+    "hospice_per_10k": 95.69377990430621,
+    "builder_hospice_ratio": 0.875,
+    "intent_per_10k": 203.3492822966507,
+    "mechanism_per_10k": 71.77033492822967,
+    "intent_mechanism_ratio": 2.8333333333333335,
+    "hallitus_subject_per_10k": 179.42583732057417,
+    "unique_verb_lemmas": 87,
+    "unique_noun_lemmas": 241,
+    "top_verbs": [
+      [
+        "olla",
+        9
+      ],
+      [
+        "pyrkiä",
+        7
+      ],
+      [
+        "voida",
+        5
+      ],
+      [
+        "elvyttää",
+        5
+      ],
+      [
+        "edistää",
+        5
+      ],
+      [
+        "laajentaa",
+        4
+      ],
+      [
+        "hyväksyä",
+        4
+      ],
+      [
+        "vahvistaa",
+        4
+      ],
+      [
+        "entistää",
+        3
+      ],
+      [
+        "toteuttaa",
+        3
+      ],
+      [
+        "lisätä",
+        3
+      ],
+      [
+        "pitää",
+        3
+      ],
+      [
+        "tulla",
+        2
+      ],
+      [
+        "säilyttää",
+        2
+      ],
+      [
+        "edellyttää",
+        2
+      ],
+      [
+        "säilyä",
+        2
+      ],
+      [
+        "suorittaa",
+        2
+      ],
+      [
+        "alentaa",
+        2
+      ],
+      [
+        "supistaa",
+        2
+      ],
+      [
+        "ottaa",
+        2
+      ]
+    ],
+    "top_adjs": [
+      [
+        "erityinen",
+        8
+      ],
+      [
+        "oleva",
+        6
+      ],
+      [
+        "taloudellinen",
+        4
+      ],
+      [
+        "sosiaalinen",
+        4
+      ],
+      [
+        "yleinen",
+        3
+      ],
+      [
+        "vakaa",
+        3
+      ],
+      [
+        "uusi",
+        3
+      ],
+      [
+        "mahdollinen",
+        3
+      ],
+      [
+        "laaja",
+        2
+      ],
+      [
+        "tehokas",
+        2
+      ]
+    ],
+    "_builder_count": 7,
+    "_hospice_count": 8,
+    "_intent_count": 17,
+    "_mechanism_count": 6,
+    "_procrastination_count": 0
+  },
+  {
+    "number": 40,
+    "name": "Fagerholm_III",
+    "year": 1958,
+    "total_tokens": 234,
+    "n_verbs": 50,
+    "n_nouns": 103,
+    "n_adjs": 36,
+    "n_passive": 13,
+    "passive_ratio": 0.26,
+    "noun_verb_ratio": 2.06,
+    "adj_per_10k": 1538.4615384615386,
+    "verb_per_10k": 2136.7521367521367,
+    "noun_per_10k": 4401.709401709401,
+    "procrastination_per_10k": 0.0,
+    "procrastination_passive_per_10k": 0.0,
+    "builder_per_10k": 128.2051282051282,
+    "hospice_per_10k": 213.67521367521368,
+    "builder_hospice_ratio": 0.6,
+    "intent_per_10k": 641.025641025641,
+    "mechanism_per_10k": 42.73504273504274,
+    "intent_mechanism_ratio": 15.0,
+    "hallitus_subject_per_10k": 384.61538461538464,
+    "unique_verb_lemmas": 33,
+    "unique_noun_lemmas": 82,
+    "top_verbs": [
+      [
+        "pyrkiä",
+        9
+      ],
+      [
+        "olla",
+        3
+      ],
+      [
+        "turvata",
+        3
+      ],
+      [
+        "tehostaa",
+        3
+      ],
+      [
+        "lisätä",
+        2
+      ],
+      [
+        "kehittää",
+        2
+      ],
+      [
+        "tukea",
+        2
+      ],
+      [
+        "aloittaa",
+        1
+      ],
+      [
+        "ottaa",
+        1
+      ],
+      [
+        "palauttaa",
+        1
+      ],
+      [
+        "jatkaa",
+        1
+      ],
+      [
+        "ylläpitää",
+        1
+      ],
+      [
+        "pysyttää",
+        1
+      ],
+      [
+        "vallita",
+        1
+      ],
+      [
+        "edistää",
+        1
+      ],
+      [
+        "poistaa",
+        1
+      ],
+      [
+        "vaikuttaa",
+        1
+      ],
+      [
+        "tulla",
+        1
+      ],
+      [
+        "estää",
+        1
+      ],
+      [
+        "vakauttaa",
+        1
+      ]
+    ],
+    "top_adjs": [
+      [
+        "eri",
+        2
+      ],
+      [
+        "oleva",
+        2
+      ],
+      [
+        "yhteiskunnallinen",
+        2
+      ],
+      [
+        "joutunut",
+        1
+      ],
+      [
+        "talouspoliittinen",
+        1
+      ],
+      [
+        "vaikea",
+        1
+      ],
+      [
+        "kiireellinen",
+        1
+      ],
+      [
+        "ajankohtainen",
+        1
+      ],
+      [
+        "viipymätön",
+        1
+      ],
+      [
+        "pitempiaikainen",
+        1
+      ]
+    ],
+    "_builder_count": 3,
+    "_hospice_count": 5,
+    "_intent_count": 15,
+    "_mechanism_count": 1,
+    "_procrastination_count": 0
+  },
+  {
+    "number": 44,
+    "name": "Kekkonen_IV",
+    "year": 1958,
+    "total_tokens": 565,
+    "n_verbs": 96,
+    "n_nouns": 259,
+    "n_adjs": 79,
+    "n_passive": 15,
+    "passive_ratio": 0.15625,
+    "noun_verb_ratio": 2.6979166666666665,
+    "adj_per_10k": 1398.2300884955753,
+    "verb_per_10k": 1699.1150442477876,
+    "noun_per_10k": 4584.070796460177,
+    "procrastination_per_10k": 0.0,
+    "procrastination_passive_per_10k": 0.0,
+    "builder_per_10k": 88.49557522123894,
+    "hospice_per_10k": 106.19469026548673,
+    "builder_hospice_ratio": 0.8333333333333334,
+    "intent_per_10k": 194.69026548672565,
+    "mechanism_per_10k": 70.79646017699115,
+    "intent_mechanism_ratio": 2.75,
+    "hallitus_subject_per_10k": 265.4867256637168,
+    "unique_verb_lemmas": 58,
+    "unique_noun_lemmas": 180,
+    "top_verbs": [
+      [
+        "pyrkiä",
+        8
+      ],
+      [
+        "olla",
+        8
+      ],
+      [
+        "ryhtyä",
+        7
+      ],
+      [
+        "pitää",
+        4
+      ],
+      [
+        "teollistaa",
+        3
+      ],
+      [
+        "elvyttää",
+        2
+      ],
+      [
+        "turvata",
+        2
+      ],
+      [
+        "estää",
+        2
+      ],
+      [
+        "kehittää",
+        2
+      ],
+      [
+        "myötävaikuttaa",
+        2
+      ],
+      [
+        "säilyttää",
+        2
+      ],
+      [
+        "huolehtia",
+        2
+      ],
+      [
+        "poistaa",
+        2
+      ],
+      [
+        "ottaa",
+        2
+      ],
+      [
+        "tehdä",
+        2
+      ],
+      [
+        "vähentää",
+        2
+      ],
+      [
+        "myöntää",
+        2
+      ],
+      [
+        "lisätä",
+        2
+      ],
+      [
+        "jatkaa",
+        1
+      ],
+      [
+        "lujittaa",
+        1
+      ]
+    ],
+    "top_adjs": [
+      [
+        "tehokas",
+        4
+      ],
+      [
+        "erityinen",
+        3
+      ],
+      [
+        "erikoistoimenpiteinen",
+        3
+      ],
+      [
+        "kansanvaltainen",
+        2
+      ],
+      [
+        "oleva",
+        2
+      ],
+      [
+        "tehtävä",
+        2
+      ],
+      [
+        "vakaa",
+        2
+      ],
+      [
+        "mukainen",
+        2
+      ],
+      [
+        "taloudellinen",
+        2
+      ],
+      [
+        "valvottava",
+        2
+      ]
+    ],
+    "_builder_count": 5,
+    "_hospice_count": 6,
+    "_intent_count": 11,
+    "_mechanism_count": 4,
+    "_procrastination_count": 0
+  },
+  {
+    "number": 42,
+    "name": "Sukselainen_II",
+    "year": 1959,
+    "total_tokens": 713,
+    "n_verbs": 129,
+    "n_nouns": 254,
+    "n_adjs": 97,
+    "n_passive": 10,
+    "passive_ratio": 0.07751937984496124,
+    "noun_verb_ratio": 1.9689922480620154,
+    "adj_per_10k": 1360.4488078541374,
+    "verb_per_10k": 1809.256661991585,
+    "noun_per_10k": 3562.4123422159887,
+    "procrastination_per_10k": 14.025245441795231,
+    "procrastination_passive_per_10k": 0.0,
+    "builder_per_10k": 14.025245441795231,
+    "hospice_per_10k": 28.050490883590463,
+    "builder_hospice_ratio": 0.5,
+    "intent_per_10k": 14.025245441795231,
+    "mechanism_per_10k": 0.0,
+    "intent_mechanism_ratio": Infinity,
+    "hallitus_subject_per_10k": 126.22720897615707,
+    "unique_verb_lemmas": 60,
+    "unique_noun_lemmas": 152,
+    "top_verbs": [
+      [
+        "olla",
+        48
+      ],
+      [
+        "saada",
+        6
+      ],
+      [
+        "voida",
+        6
+      ],
+      [
+        "antaa",
+        3
+      ],
+      [
+        "tuntea",
+        3
+      ],
+      [
+        "elää",
+        2
+      ],
+      [
+        "yrittää",
+        2
+      ],
+      [
+        "muodostaa",
+        2
+      ],
+      [
+        "pyytää",
+        2
+      ],
+      [
+        "päästä",
+        2
+      ],
+      [
+        "katsoa",
+        2
+      ],
+      [
+        "tietää",
+        2
+      ],
+      [
+        "tarvita",
+        2
+      ],
+      [
+        "mennä",
+        1
+      ],
+      [
+        "tuoda",
+        1
+      ],
+      [
+        "luoda",
+        1
+      ],
+      [
+        "lähteä",
+        1
+      ],
+      [
+        "tukea",
+        1
+      ],
+      [
+        "ratkaista",
+        1
+      ],
+      [
+        "ajautua",
+        1
+      ]
+    ],
+    "top_adjs": [
+      [
+        "uusi",
+        5
+      ],
+      [
+        "tehtävä",
+        3
+      ],
+      [
+        "vaikea",
+        3
+      ],
+      [
+        "oltu",
+        2
+      ],
+      [
+        "parlamentaarinen",
+        2
+      ],
+      [
+        "viime",
+        2
+      ],
+      [
+        "käyttänyt",
+        2
+      ],
+      [
+        "oleva",
+        2
+      ],
+      [
+        "jokainen",
+        2
+      ],
+      [
+        "huono",
+        2
+      ]
+    ],
+    "_builder_count": 1,
+    "_hospice_count": 2,
+    "_intent_count": 1,
+    "_mechanism_count": 0,
+    "_procrastination_count": 1
+  },
+  {
+    "number": 46,
+    "name": "Miettunen",
+    "year": 1961,
+    "total_tokens": 242,
+    "n_verbs": 32,
+    "n_nouns": 127,
+    "n_adjs": 27,
+    "n_passive": 1,
+    "passive_ratio": 0.03125,
+    "noun_verb_ratio": 3.96875,
+    "adj_per_10k": 1115.702479338843,
+    "verb_per_10k": 1322.314049586777,
+    "noun_per_10k": 5247.933884297521,
+    "procrastination_per_10k": 0.0,
+    "procrastination_passive_per_10k": 0.0,
+    "builder_per_10k": 123.96694214876034,
+    "hospice_per_10k": 165.28925619834712,
+    "builder_hospice_ratio": 0.75,
+    "intent_per_10k": 413.22314049586777,
+    "mechanism_per_10k": 0.0,
+    "intent_mechanism_ratio": Infinity,
+    "hallitus_subject_per_10k": 330.57851239669424,
+    "unique_verb_lemmas": 22,
+    "unique_noun_lemmas": 84,
+    "top_verbs": [
+      [
+        "edistää",
+        3
+      ],
+      [
+        "kiinnittää",
+        3
+      ],
+      [
+        "olla",
+        2
+      ],
+      [
+        "kehittää",
+        2
+      ],
+      [
+        "pyrkiä",
+        2
+      ],
+      [
+        "turvata",
+        2
+      ],
+      [
+        "parantaa",
+        2
+      ],
+      [
+        "tukea",
+        2
+      ],
+      [
+        "jatkaa",
+        1
+      ],
+      [
+        "ylläpitää",
+        1
+      ],
+      [
+        "lisätä",
+        1
+      ],
+      [
+        "rauhoittua",
+        1
+      ],
+      [
+        "haluta",
+        1
+      ],
+      [
+        "helpottaa",
+        1
+      ],
+      [
+        "sopeutua",
+        1
+      ],
+      [
+        "pysyä",
+        1
+      ],
+      [
+        "tähdätä",
+        1
+      ],
+      [
+        "laatia",
+        1
+      ],
+      [
+        "tahtoa",
+        1
+      ],
+      [
+        "toteuttaa",
+        1
+      ]
+    ],
+    "top_adjs": [
+      [
+        "eri",
+        3
+      ],
+      [
+        "taloudellinen",
+        2
+      ],
+      [
+        "hyvä",
+        1
+      ],
+      [
+        "luottamuksellinen",
+        1
+      ],
+      [
+        "erityinen",
+        1
+      ],
+      [
+        "välinen",
+        1
+      ],
+      [
+        "sovinnollinen",
+        1
+      ],
+      [
+        "parlamentaarinen",
+        1
+      ],
+      [
+        "tasapainoinen",
+        1
+      ],
+      [
+        "muuttuva",
+        1
+      ]
+    ],
+    "_builder_count": 3,
+    "_hospice_count": 4,
+    "_intent_count": 10,
+    "_mechanism_count": 0,
+    "_procrastination_count": 0
+  },
+  {
+    "number": 45,
+    "name": "Kekkonen_V",
+    "year": 1962,
+    "total_tokens": 478,
+    "n_verbs": 76,
+    "n_nouns": 202,
+    "n_adjs": 77,
+    "n_passive": 2,
+    "passive_ratio": 0.02631578947368421,
+    "noun_verb_ratio": 2.6578947368421053,
+    "adj_per_10k": 1610.8786610878662,
+    "verb_per_10k": 1589.958158995816,
+    "noun_per_10k": 4225.941422594142,
+    "procrastination_per_10k": 41.84100418410041,
+    "procrastination_passive_per_10k": 0.0,
+    "builder_per_10k": 83.68200836820083,
+    "hospice_per_10k": 104.60251046025104,
+    "builder_hospice_ratio": 0.8,
+    "intent_per_10k": 230.12552301255232,
+    "mechanism_per_10k": 0.0,
+    "intent_mechanism_ratio": Infinity,
+    "hallitus_subject_per_10k": 313.8075313807531,
+    "unique_verb_lemmas": 52,
+    "unique_noun_lemmas": 123,
+    "top_verbs": [
+      [
+        "tulla",
+        6
+      ],
+      [
+        "olla",
+        6
+      ],
+      [
+        "pyrkiä",
+        4
+      ],
+      [
+        "selvittää",
+        2
+      ],
+      [
+        "hoitaa",
+        2
+      ],
+      [
+        "turvata",
+        2
+      ],
+      [
+        "ylläpitää",
+        2
+      ],
+      [
+        "kanssakäydä",
+        2
+      ],
+      [
+        "edistää",
+        2
+      ],
+      [
+        "parantaa",
+        2
+      ],
+      [
+        "järjestää",
+        2
+      ],
+      [
+        "tukea",
+        2
+      ],
+      [
+        "kehittää",
+        2
+      ],
+      [
+        "voida",
+        2
+      ],
+      [
+        "häiritä",
+        1
+      ],
+      [
+        "heiketä",
+        1
+      ],
+      [
+        "vahvistaa",
+        1
+      ],
+      [
+        "nähdä",
+        1
+      ],
+      [
+        "palauttaa",
+        1
+      ],
+      [
+        "säästää",
+        1
+      ]
+    ],
+    "top_adjs": [
+      [
+        "tehtävä",
+        5
+      ],
+      [
+        "erityinen",
+        3
+      ],
+      [
+        "kansainvälinen",
+        3
+      ],
+      [
+        "luottamuksellinen",
+        3
+      ],
+      [
+        "tehokas",
+        3
+      ],
+      [
+        "kehitty",
+        2
+      ],
+      [
+        "tuotannollinen",
+        2
+      ],
+      [
+        "taloudellinen",
+        2
+      ],
+      [
+        "eri",
+        2
+      ],
+      [
+        "parlamentaarinen",
+        2
+      ]
+    ],
+    "_builder_count": 4,
+    "_hospice_count": 5,
+    "_intent_count": 11,
+    "_mechanism_count": 0,
+    "_procrastination_count": 2
+  },
+  {
+    "number": 47,
+    "name": "Karjalainen",
+    "year": 1962,
+    "total_tokens": 801,
+    "n_verbs": 147,
+    "n_nouns": 398,
+    "n_adjs": 88,
+    "n_passive": 35,
+    "passive_ratio": 0.23809523809523808,
+    "noun_verb_ratio": 2.707482993197279,
+    "adj_per_10k": 1098.6267166042448,
+    "verb_per_10k": 1835.2059925093633,
+    "noun_per_10k": 4968.789013732834,
+    "procrastination_per_10k": 37.453183520599254,
+    "procrastination_passive_per_10k": 0.0,
+    "builder_per_10k": 74.90636704119851,
+    "hospice_per_10k": 74.90636704119851,
+    "builder_hospice_ratio": 1.0,
+    "intent_per_10k": 199.75031210986268,
+    "mechanism_per_10k": 112.35955056179775,
+    "intent_mechanism_ratio": 1.7777777777777777,
+    "hallitus_subject_per_10k": 324.59425717852685,
+    "unique_verb_lemmas": 74,
+    "unique_noun_lemmas": 248,
+    "top_verbs": [
+      [
+        "ryhtyä",
+        11
+      ],
+      [
+        "toteuttaa",
+        5
+      ],
+      [
+        "pyrkiä",
+        5
+      ],
+      [
+        "kiinnittää",
+        5
+      ],
+      [
+        "asettaa",
+        4
+      ],
+      [
+        "saattaa",
+        4
+      ],
+      [
+        "tutkia",
+        4
+      ],
+      [
+        "olla",
+        4
+      ],
+      [
+        "valmistaa",
+        4
+      ],
+      [
+        "edistää",
+        4
+      ],
+      [
+        "antaa",
+        3
+      ],
+      [
+        "selvittää",
+        3
+      ],
+      [
+        "poistaa",
+        3
+      ],
+      [
+        "lieventää",
+        3
+      ],
+      [
+        "järjestää",
+        3
+      ],
+      [
+        "voida",
+        3
+      ],
+      [
+        "alentaa",
+        3
+      ],
+      [
+        "säilyttää",
+        3
+      ],
+      [
+        "lisätä",
+        3
+      ],
+      [
+        "valmistella",
+        3
+      ]
+    ],
+    "top_adjs": [
+      [
+        "välitön",
+        5
+      ],
+      [
+        "yleinen",
+        3
+      ],
+      [
+        "vastaava",
+        3
+      ],
+      [
+        "oleva",
+        3
+      ],
+      [
+        "tapahtunut",
+        3
+      ],
+      [
+        "eritty",
+        3
+      ],
+      [
+        "kehitty",
+        2
+      ],
+      [
+        "kotimainen",
+        2
+      ],
+      [
+        "ulkomainen",
+        2
+      ],
+      [
+        "erityinen",
+        2
+      ]
+    ],
+    "_builder_count": 6,
+    "_hospice_count": 6,
+    "_intent_count": 16,
+    "_mechanism_count": 9,
+    "_procrastination_count": 3
+  },
+  {
+    "number": 49,
+    "name": "Virolainen",
+    "year": 1964,
+    "total_tokens": 237,
+    "n_verbs": 47,
+    "n_nouns": 115,
+    "n_adjs": 34,
+    "n_passive": 8,
+    "passive_ratio": 0.1702127659574468,
+    "noun_verb_ratio": 2.4468085106382977,
+    "adj_per_10k": 1434.5991561181434,
+    "verb_per_10k": 1983.1223628691982,
+    "noun_per_10k": 4852.320675105485,
+    "procrastination_per_10k": 0.0,
+    "procrastination_passive_per_10k": 0.0,
+    "builder_per_10k": 84.38818565400844,
+    "hospice_per_10k": 84.38818565400844,
+    "builder_hospice_ratio": 1.0,
+    "intent_per_10k": 379.746835443038,
+    "mechanism_per_10k": 0.0,
+    "intent_mechanism_ratio": Infinity,
+    "hallitus_subject_per_10k": 421.94092827004215,
+    "unique_verb_lemmas": 36,
+    "unique_noun_lemmas": 83,
+    "top_verbs": [
+      [
+        "noudattaa",
+        4
+      ],
+      [
+        "pyrkiä",
+        3
+      ],
+      [
+        "parantaa",
+        3
+      ],
+      [
+        "kiinnittää",
+        2
+      ],
+      [
+        "hoitaa",
+        2
+      ],
+      [
+        "tehostaa",
+        2
+      ],
+      [
+        "ottaa",
+        2
+      ],
+      [
+        "lujittaa",
+        1
+      ],
+      [
+        "kehittää",
+        1
+      ],
+      [
+        "neuvotella",
+        1
+      ],
+      [
+        "sovitella",
+        1
+      ],
+      [
+        "lisätä",
+        1
+      ],
+      [
+        "tukea",
+        1
+      ],
+      [
+        "edistää",
+        1
+      ],
+      [
+        "toimia",
+        1
+      ],
+      [
+        "laajentaa",
+        1
+      ],
+      [
+        "olla",
+        1
+      ],
+      [
+        "ylläpitää",
+        1
+      ],
+      [
+        "kohottaa",
+        1
+      ],
+      [
+        "vakauttaa",
+        1
+      ]
+    ],
+    "top_adjs": [
+      [
+        "eri",
+        5
+      ],
+      [
+        "virolainen",
+        2
+      ],
+      [
+        "eritty",
+        2
+      ],
+      [
+        "taloudellinen",
+        2
+      ],
+      [
+        "luottamuksellinen",
+        1
+      ],
+      [
+        "sisäinen",
+        1
+      ],
+      [
+        "välinen",
+        1
+      ],
+      [
+        "käytettävä",
+        1
+      ],
+      [
+        "oleva",
+        1
+      ],
+      [
+        "kansainvälinen",
+        1
+      ]
+    ],
+    "_builder_count": 2,
+    "_hospice_count": 2,
+    "_intent_count": 9,
+    "_mechanism_count": 0,
+    "_procrastination_count": 0
+  },
+  {
+    "number": 50,
+    "name": "Paasio",
+    "year": 1966,
+    "total_tokens": 627,
+    "n_verbs": 124,
+    "n_nouns": 311,
+    "n_adjs": 68,
+    "n_passive": 31,
+    "passive_ratio": 0.25,
+    "noun_verb_ratio": 2.5080645161290325,
+    "adj_per_10k": 1084.5295055821373,
+    "verb_per_10k": 1977.6714513556617,
+    "noun_per_10k": 4960.127591706539,
+    "procrastination_per_10k": 31.89792663476874,
+    "procrastination_passive_per_10k": 15.94896331738437,
+    "builder_per_10k": 255.18341307814993,
+    "hospice_per_10k": 79.74481658692184,
+    "builder_hospice_ratio": 3.2,
+    "intent_per_10k": 478.4688995215311,
+    "mechanism_per_10k": 63.79585326953748,
+    "intent_mechanism_ratio": 7.5,
+    "hallitus_subject_per_10k": 350.8771929824561,
+    "unique_verb_lemmas": 64,
+    "unique_noun_lemmas": 200,
+    "top_verbs": [
+      [
+        "pyrkiä",
+        9
+      ],
+      [
+        "parantaa",
+        8
+      ],
+      [
+        "kehittää",
+        6
+      ],
+      [
+        "tukea",
+        5
+      ],
+      [
+        "lisätä",
+        5
+      ],
+      [
+        "tehostaa",
+        5
+      ],
+      [
+        "ryhtyä",
+        5
+      ],
+      [
+        "uudistaa",
+        4
+      ],
+      [
+        "edistää",
+        3
+      ],
+      [
+        "ottaa",
+        3
+      ],
+      [
+        "pitää",
+        3
+      ],
+      [
+        "toteuttaa",
+        3
+      ],
+      [
+        "voida",
+        3
+      ],
+      [
+        "turvata",
+        2
+      ],
+      [
+        "poistaa",
+        2
+      ],
+      [
+        "luoda",
+        2
+      ],
+      [
+        "soveltaa",
+        2
+      ],
+      [
+        "tarkistaa",
+        2
+      ],
+      [
+        "päästä",
+        2
+      ],
+      [
+        "olla",
+        2
+      ]
+    ],
+    "top_adjs": [
+      [
+        "taloudellinen",
+        6
+      ],
+      [
+        "tehokas",
+        3
+      ],
+      [
+        "uusi",
+        3
+      ],
+      [
+        "kansainvälinen",
+        2
+      ],
+      [
+        "hyvä",
+        2
+      ],
+      [
+        "pieni",
+        2
+      ],
+      [
+        "eri",
+        2
+      ],
+      [
+        "oleva",
+        2
+      ],
+      [
+        "vakaa",
+        2
+      ],
+      [
+        "erityinen",
+        2
+      ]
+    ],
+    "_builder_count": 16,
+    "_hospice_count": 5,
+    "_intent_count": 30,
+    "_mechanism_count": 4,
+    "_procrastination_count": 2
+  },
+  {
+    "number": 51,
+    "name": "Koivisto",
+    "year": 1968,
+    "total_tokens": 929,
+    "n_verbs": 186,
+    "n_nouns": 422,
+    "n_adjs": 119,
+    "n_passive": 51,
+    "passive_ratio": 0.27419354838709675,
+    "noun_verb_ratio": 2.2688172043010755,
+    "adj_per_10k": 1280.9472551130245,
+    "verb_per_10k": 2002.1528525296017,
+    "noun_per_10k": 4542.518837459635,
+    "procrastination_per_10k": 21.52852529601722,
+    "procrastination_passive_per_10k": 21.52852529601722,
+    "builder_per_10k": 193.756727664155,
+    "hospice_per_10k": 129.17115177610333,
+    "builder_hospice_ratio": 1.5,
+    "intent_per_10k": 236.81377825618944,
+    "mechanism_per_10k": 86.11410118406889,
+    "intent_mechanism_ratio": 2.75,
+    "hallitus_subject_per_10k": 150.69967707212055,
+    "unique_verb_lemmas": 95,
+    "unique_noun_lemmas": 249,
+    "top_verbs": [
+      [
+        "kehittää",
+        10
+      ],
+      [
+        "olla",
+        9
+      ],
+      [
+        "turvata",
+        6
+      ],
+      [
+        "lisätä",
+        6
+      ],
+      [
+        "ryhtyä",
+        6
+      ],
+      [
+        "pyrkiä",
+        6
+      ],
+      [
+        "parantaa",
+        5
+      ],
+      [
+        "tukea",
+        4
+      ],
+      [
+        "ottaa",
+        4
+      ],
+      [
+        "elvyttää",
+        4
+      ],
+      [
+        "toteuttaa",
+        4
+      ],
+      [
+        "tehostaa",
+        4
+      ],
+      [
+        "jatkaa",
+        3
+      ],
+      [
+        "kiinnittää",
+        3
+      ],
+      [
+        "voida",
+        3
+      ],
+      [
+        "pitää",
+        3
+      ],
+      [
+        "tarvita",
+        3
+      ],
+      [
+        "entistää",
+        3
+      ],
+      [
+        "nopeuttaa",
+        3
+      ],
+      [
+        "helpottaa",
+        3
+      ]
+    ],
+    "top_adjs": [
+      [
+        "oleva",
+        10
+      ],
+      [
+        "taloudellinen",
+        9
+      ],
+      [
+        "erityinen",
+        4
+      ],
+      [
+        "kansainvälinen",
+        3
+      ],
+      [
+        "eritty",
+        3
+      ],
+      [
+        "tapahtuva",
+        3
+      ],
+      [
+        "tarvittava",
+        3
+      ],
+      [
+        "hyvä",
+        2
+      ],
+      [
+        "luottamuksellinen",
+        2
+      ],
+      [
+        "mukainen",
+        2
+      ]
+    ],
+    "_builder_count": 18,
+    "_hospice_count": 12,
+    "_intent_count": 22,
+    "_mechanism_count": 8,
+    "_procrastination_count": 2
+  },
+  {
+    "number": 52,
+    "name": "Aura",
+    "year": 1970,
+    "total_tokens": 213,
+    "n_verbs": 22,
+    "n_nouns": 103,
+    "n_adjs": 30,
+    "n_passive": 2,
+    "passive_ratio": 0.09090909090909091,
+    "noun_verb_ratio": 4.681818181818182,
+    "adj_per_10k": 1408.4507042253522,
+    "verb_per_10k": 1032.8638497652582,
+    "noun_per_10k": 4835.680751173709,
+    "procrastination_per_10k": 0.0,
+    "procrastination_passive_per_10k": 0.0,
+    "builder_per_10k": 46.948356807511736,
+    "hospice_per_10k": 46.948356807511736,
+    "builder_hospice_ratio": 1.0,
+    "intent_per_10k": 0.0,
+    "mechanism_per_10k": 0.0,
+    "intent_mechanism_ratio": Infinity,
+    "hallitus_subject_per_10k": 375.5868544600939,
+    "unique_verb_lemmas": 17,
+    "unique_noun_lemmas": 55,
+    "top_verbs": [
+      [
+        "olla",
+        6
+      ],
+      [
+        "julkaista",
+        1
+      ],
+      [
+        "osoittaa",
+        1
+      ],
+      [
+        "käydä",
+        1
+      ],
+      [
+        "laatia",
+        1
+      ],
+      [
+        "vuodella",
+        1
+      ],
+      [
+        "tähdätä",
+        1
+      ],
+      [
+        "turvata",
+        1
+      ],
+      [
+        "luoda",
+        1
+      ],
+      [
+        "täydentää",
+        1
+      ],
+      [
+        "uskoa",
+        1
+      ],
+      [
+        "saada",
+        1
+      ],
+      [
+        "mahdollistaa",
+        1
+      ],
+      [
+        "asettaa",
+        1
+      ],
+      [
+        "toivoa",
+        1
+      ],
+      [
+        "vaikuttaa",
+        1
+      ],
+      [
+        "syntyä",
+        1
+      ]
+    ],
+    "top_adjs": [
+      [
+        "mahdollinen",
+        3
+      ],
+      [
+        "tehtävä",
+        2
+      ],
+      [
+        "tarpeellinen",
+        1
+      ],
+      [
+        "erillinen",
+        1
+      ],
+      [
+        "uusi",
+        1
+      ],
+      [
+        "välitön",
+        1
+      ],
+      [
+        "tuleva",
+        1
+      ],
+      [
+        "keskeinen",
+        1
+      ],
+      [
+        "syntynyt",
+        1
+      ],
+      [
+        "ensisijainen",
+        1
+      ]
+    ],
+    "_builder_count": 1,
+    "_hospice_count": 1,
+    "_intent_count": 0,
+    "_mechanism_count": 0,
+    "_procrastination_count": 0
+  },
+  {
+    "number": 53,
+    "name": "Karjalainen_II",
+    "year": 1970,
+    "total_tokens": 1809,
+    "n_verbs": 362,
+    "n_nouns": 814,
+    "n_adjs": 244,
+    "n_passive": 111,
+    "passive_ratio": 0.30662983425414364,
+    "noun_verb_ratio": 2.248618784530387,
+    "adj_per_10k": 1348.8114980652294,
+    "verb_per_10k": 2001.1055831951355,
+    "noun_per_10k": 4499.723604201216,
+    "procrastination_per_10k": 16.58374792703151,
+    "procrastination_passive_per_10k": 5.527915975677169,
+    "builder_per_10k": 182.4212271973466,
+    "hospice_per_10k": 105.03040353786623,
+    "builder_hospice_ratio": 1.736842105263158,
+    "intent_per_10k": 287.45163073521286,
+    "mechanism_per_10k": 127.14206744057489,
+    "intent_mechanism_ratio": 2.260869565217391,
+    "hallitus_subject_per_10k": 121.61415146489773,
+    "unique_verb_lemmas": 131,
+    "unique_noun_lemmas": 505,
+    "top_verbs": [
+      [
+        "olla",
+        19
+      ],
+      [
+        "ryhtyä",
+        18
+      ],
+      [
+        "toteuttaa",
+        14
+      ],
+      [
+        "parantaa",
+        12
+      ],
+      [
+        "tukea",
+        12
+      ],
+      [
+        "lisätä",
+        10
+      ],
+      [
+        "pyrkiä",
+        10
+      ],
+      [
+        "tehostaa",
+        10
+      ],
+      [
+        "turvata",
+        8
+      ],
+      [
+        "edistää",
+        8
+      ],
+      [
+        "voida",
+        8
+      ],
+      [
+        "kiinnittää",
+        7
+      ],
+      [
+        "poistaa",
+        6
+      ],
+      [
+        "perustaa",
+        6
+      ],
+      [
+        "järjestää",
+        6
+      ],
+      [
+        "saattaa",
+        5
+      ],
+      [
+        "ottaa",
+        5
+      ],
+      [
+        "säätää",
+        5
+      ],
+      [
+        "luopua",
+        5
+      ],
+      [
+        "laajentaa",
+        4
+      ]
+    ],
+    "top_adjs": [
+      [
+        "taloudellinen",
+        14
+      ],
+      [
+        "tehokas",
+        9
+      ],
+      [
+        "erityinen",
+        6
+      ],
+      [
+        "yleinen",
+        6
+      ],
+      [
+        "eri",
+        5
+      ],
+      [
+        "riittävä",
+        5
+      ],
+      [
+        "pysyvä",
+        4
+      ],
+      [
+        "alueellinen",
+        4
+      ],
+      [
+        "mahdollinen",
+        4
+      ],
+      [
+        "oleva",
+        4
+      ]
+    ],
+    "_builder_count": 33,
+    "_hospice_count": 19,
+    "_intent_count": 52,
+    "_mechanism_count": 23,
+    "_procrastination_count": 3
+  },
+  {
+    "number": 54,
+    "name": "Aura_II",
+    "year": 1971,
+    "total_tokens": 548,
+    "n_verbs": 83,
+    "n_nouns": 230,
+    "n_adjs": 62,
+    "n_passive": 9,
+    "passive_ratio": 0.10843373493975904,
+    "noun_verb_ratio": 2.7710843373493974,
+    "adj_per_10k": 1131.3868613138686,
+    "verb_per_10k": 1514.5985401459855,
+    "noun_per_10k": 4197.080291970803,
+    "procrastination_per_10k": 36.496350364963504,
+    "procrastination_passive_per_10k": 36.496350364963504,
+    "builder_per_10k": 0.0,
+    "hospice_per_10k": 36.496350364963504,
+    "builder_hospice_ratio": 0.0,
+    "intent_per_10k": 54.74452554744526,
+    "mechanism_per_10k": 0.0,
+    "intent_mechanism_ratio": Infinity,
+    "hallitus_subject_per_10k": 200.72992700729927,
+    "unique_verb_lemmas": 51,
+    "unique_noun_lemmas": 145,
+    "top_verbs": [
+      [
+        "olla",
+        18
+      ],
+      [
+        "tulla",
+        4
+      ],
+      [
+        "voida",
+        3
+      ],
+      [
+        "vakuuttaa",
+        2
+      ],
+      [
+        "pyrkiä",
+        2
+      ],
+      [
+        "saada",
+        2
+      ],
+      [
+        "tehdä",
+        2
+      ],
+      [
+        "saattaa",
+        2
+      ],
+      [
+        "vaatia",
+        2
+      ],
+      [
+        "lähteä",
+        2
+      ],
+      [
+        "arvioida",
+        2
+      ],
+      [
+        "nousta",
+        2
+      ],
+      [
+        "neuvotella",
+        2
+      ],
+      [
+        "määritellä",
+        1
+      ],
+      [
+        "yllättää",
+        1
+      ],
+      [
+        "joutua",
+        1
+      ],
+      [
+        "tarttua",
+        1
+      ],
+      [
+        "tuoda",
+        1
+      ],
+      [
+        "tahtoa",
+        1
+      ],
+      [
+        "hypätä",
+        1
+      ]
+    ],
+    "top_adjs": [
+      [
+        "uusi",
+        4
+      ],
+      [
+        "antanut",
+        2
+      ],
+      [
+        "viime",
+        2
+      ],
+      [
+        "mahdollinen",
+        2
+      ],
+      [
+        "tärkeä",
+        2
+      ],
+      [
+        "kansainvälinen",
+        2
+      ],
+      [
+        "tehtävä",
+        2
+      ],
+      [
+        "julkaistu",
+        2
+      ],
+      [
+        "parlamentaarinen",
+        2
+      ],
+      [
+        "erillinen",
+        1
+      ]
+    ],
+    "_builder_count": 0,
+    "_hospice_count": 2,
+    "_intent_count": 3,
+    "_mechanism_count": 0,
+    "_procrastination_count": 2
+  },
+  {
+    "number": 55,
+    "name": "Paasio_II",
+    "year": 1972,
+    "total_tokens": 869,
+    "n_verbs": 164,
+    "n_nouns": 403,
+    "n_adjs": 113,
+    "n_passive": 44,
+    "passive_ratio": 0.2682926829268293,
+    "noun_verb_ratio": 2.457317073170732,
+    "adj_per_10k": 1300.3452243958575,
+    "verb_per_10k": 1887.2266973532799,
+    "noun_per_10k": 4637.514384349827,
+    "procrastination_per_10k": 11.507479861910241,
+    "procrastination_passive_per_10k": 11.507479861910241,
+    "builder_per_10k": 310.70195627157653,
+    "hospice_per_10k": 92.05983889528193,
+    "builder_hospice_ratio": 3.375,
+    "intent_per_10k": 333.71691599539696,
+    "mechanism_per_10k": 34.52243958573072,
+    "intent_mechanism_ratio": 9.666666666666666,
+    "hallitus_subject_per_10k": 356.7318757192175,
+    "unique_verb_lemmas": 75,
+    "unique_noun_lemmas": 240,
+    "top_verbs": [
+      [
+        "toteuttaa",
+        13
+      ],
+      [
+        "kehittää",
+        8
+      ],
+      [
+        "pyrkiä",
+        7
+      ],
+      [
+        "parantaa",
+        7
+      ],
+      [
+        "ryhtyä",
+        6
+      ],
+      [
+        "lisätä",
+        6
+      ],
+      [
+        "olla",
+        5
+      ],
+      [
+        "turvata",
+        5
+      ],
+      [
+        "tehostaa",
+        5
+      ],
+      [
+        "valmistella",
+        5
+      ],
+      [
+        "edistää",
+        4
+      ],
+      [
+        "uudistaa",
+        4
+      ],
+      [
+        "tukea",
+        4
+      ],
+      [
+        "tulla",
+        3
+      ],
+      [
+        "pitää",
+        3
+      ],
+      [
+        "laajentaa",
+        3
+      ],
+      [
+        "kaventaa",
+        3
+      ],
+      [
+        "antaa",
+        3
+      ],
+      [
+        "valvoa",
+        2
+      ],
+      [
+        "sulkea",
+        2
+      ]
+    ],
+    "top_adjs": [
+      [
+        "taloudellinen",
+        10
+      ],
+      [
+        "erityinen",
+        4
+      ],
+      [
+        "hyvä",
+        3
+      ],
+      [
+        "kaupallinen",
+        3
+      ],
+      [
+        "eri",
+        3
+      ],
+      [
+        "tehokas",
+        3
+      ],
+      [
+        "uusi",
+        3
+      ],
+      [
+        "koskeva",
+        3
+      ],
+      [
+        "mahdollinen",
+        2
+      ],
+      [
+        "tähtäävä",
+        2
+      ]
+    ],
+    "_builder_count": 27,
+    "_hospice_count": 8,
+    "_intent_count": 29,
+    "_mechanism_count": 3,
+    "_procrastination_count": 1
+  },
+  {
+    "number": 56,
+    "name": "Sorsa",
+    "year": 1972,
+    "total_tokens": 1839,
+    "n_verbs": 416,
+    "n_nouns": 873,
+    "n_adjs": 214,
+    "n_passive": 195,
+    "passive_ratio": 0.46875,
+    "noun_verb_ratio": 2.0985576923076925,
+    "adj_per_10k": 1163.6759108210983,
+    "verb_per_10k": 2262.098966829799,
+    "noun_per_10k": 4747.145187601957,
+    "procrastination_per_10k": 108.75475802066342,
+    "procrastination_passive_per_10k": 97.87928221859706,
+    "builder_per_10k": 342.5774877650897,
+    "hospice_per_10k": 157.6943991299619,
+    "builder_hospice_ratio": 2.1724137931034484,
+    "intent_per_10k": 277.3246329526917,
+    "mechanism_per_10k": 92.44154431756388,
+    "intent_mechanism_ratio": 3.0,
+    "hallitus_subject_per_10k": 141.38118542686243,
+    "unique_verb_lemmas": 114,
+    "unique_noun_lemmas": 530,
+    "top_verbs": [
+      [
+        "selvittää",
+        20
+      ],
+      [
+        "kehittää",
+        19
+      ],
+      [
+        "tehostaa",
+        18
+      ],
+      [
+        "toteuttaa",
+        17
+      ],
+      [
+        "pyrkiä",
+        16
+      ],
+      [
+        "ryhtyä",
+        15
+      ],
+      [
+        "turvata",
+        14
+      ],
+      [
+        "uudistaa",
+        12
+      ],
+      [
+        "parantaa",
+        11
+      ],
+      [
+        "olla",
+        10
+      ],
+      [
+        "edistää",
+        9
+      ],
+      [
+        "aikaansaada",
+        9
+      ],
+      [
+        "ottaa",
+        9
+      ],
+      [
+        "lisätä",
+        8
+      ],
+      [
+        "laajentaa",
+        8
+      ],
+      [
+        "laatia",
+        8
+      ],
+      [
+        "pitää",
+        7
+      ],
+      [
+        "tukea",
+        7
+      ],
+      [
+        "jatkaa",
+        7
+      ],
+      [
+        "luoda",
+        6
+      ]
+    ],
+    "top_adjs": [
+      [
+        "taloudellinen",
+        11
+      ],
+      [
+        "oleva",
+        9
+      ],
+      [
+        "tehokas",
+        7
+      ],
+      [
+        "koskeva",
+        6
+      ],
+      [
+        "kotimainen",
+        6
+      ],
+      [
+        "valtakunnallinen",
+        5
+      ],
+      [
+        "hyvä",
+        4
+      ],
+      [
+        "erityinen",
+        4
+      ],
+      [
+        "mahdollinen",
+        4
+      ],
+      [
+        "alueellinen",
+        4
+      ]
+    ],
+    "_builder_count": 63,
+    "_hospice_count": 29,
+    "_intent_count": 51,
+    "_mechanism_count": 17,
+    "_procrastination_count": 20
+  },
+  {
+    "number": 58,
+    "name": "Miettunen_II",
+    "year": 1975,
+    "total_tokens": 207,
+    "n_verbs": 34,
+    "n_nouns": 87,
+    "n_adjs": 35,
+    "n_passive": 7,
+    "passive_ratio": 0.20588235294117646,
+    "noun_verb_ratio": 2.5588235294117645,
+    "adj_per_10k": 1690.8212560386473,
+    "verb_per_10k": 1642.5120772946862,
+    "noun_per_10k": 4202.898550724637,
+    "procrastination_per_10k": 48.30917874396135,
+    "procrastination_passive_per_10k": 0.0,
+    "builder_per_10k": 193.2367149758454,
+    "hospice_per_10k": 144.92753623188406,
+    "builder_hospice_ratio": 1.3333333333333333,
+    "intent_per_10k": 144.92753623188406,
+    "mechanism_per_10k": 0.0,
+    "intent_mechanism_ratio": Infinity,
+    "hallitus_subject_per_10k": 483.09178743961354,
+    "unique_verb_lemmas": 27,
+    "unique_noun_lemmas": 62,
+    "top_verbs": [
+      [
+        "muodostaa",
+        3
+      ],
+      [
+        "olla",
+        2
+      ],
+      [
+        "ylläpitää",
+        2
+      ],
+      [
+        "kehittää",
+        2
+      ],
+      [
+        "toteuttaa",
+        2
+      ],
+      [
+        "tukea",
+        2
+      ],
+      [
+        "turvata",
+        1
+      ],
+      [
+        "yhtyä",
+        1
+      ],
+      [
+        "esittää",
+        1
+      ],
+      [
+        "uhata",
+        1
+      ],
+      [
+        "ulottua",
+        1
+      ],
+      [
+        "asettaa",
+        1
+      ],
+      [
+        "saavuttaa",
+        1
+      ],
+      [
+        "valmistaa",
+        1
+      ],
+      [
+        "ryhtyä",
+        1
+      ],
+      [
+        "edellyttää",
+        1
+      ],
+      [
+        "pitää",
+        1
+      ],
+      [
+        "suorittaa",
+        1
+      ],
+      [
+        "katkaista",
+        1
+      ],
+      [
+        "tulla",
+        1
+      ]
+    ],
+    "top_adjs": [
+      [
+        "nopea",
+        2
+      ],
+      [
+        "vaikuttava",
+        2
+      ],
+      [
+        "laaja",
+        2
+      ],
+      [
+        "aktiivinen",
+        2
+      ],
+      [
+        "tehokas",
+        2
+      ],
+      [
+        "sosialidemokraattinen",
+        1
+      ],
+      [
+        "demokraattinen",
+        1
+      ],
+      [
+        "liberaalinen",
+        1
+      ],
+      [
+        "parlamentaarinen",
+        1
+      ],
+      [
+        "tärkeä",
+        1
+      ]
+    ],
+    "_builder_count": 4,
+    "_hospice_count": 3,
+    "_intent_count": 3,
+    "_mechanism_count": 0,
+    "_procrastination_count": 1
+  },
+  {
+    "number": 59,
+    "name": "Miettunen_III",
+    "year": 1976,
+    "total_tokens": 374,
+    "n_verbs": 70,
+    "n_nouns": 164,
+    "n_adjs": 48,
+    "n_passive": 11,
+    "passive_ratio": 0.15714285714285714,
+    "noun_verb_ratio": 2.342857142857143,
+    "adj_per_10k": 1283.4224598930482,
+    "verb_per_10k": 1871.6577540106953,
+    "noun_per_10k": 4385.026737967914,
+    "procrastination_per_10k": 26.7379679144385,
+    "procrastination_passive_per_10k": 26.7379679144385,
+    "builder_per_10k": 106.951871657754,
+    "hospice_per_10k": 160.42780748663102,
+    "builder_hospice_ratio": 0.6666666666666666,
+    "intent_per_10k": 267.379679144385,
+    "mechanism_per_10k": 80.21390374331551,
+    "intent_mechanism_ratio": 3.3333333333333335,
+    "hallitus_subject_per_10k": 401.06951871657753,
+    "unique_verb_lemmas": 46,
+    "unique_noun_lemmas": 116,
+    "top_verbs": [
+      [
+        "pyrkiä",
+        5
+      ],
+      [
+        "turvata",
+        5
+      ],
+      [
+        "olla",
+        5
+      ],
+      [
+        "kehittää",
+        3
+      ],
+      [
+        "huolehtia",
+        3
+      ],
+      [
+        "edellyttää",
+        2
+      ],
+      [
+        "aikaansaada",
+        2
+      ],
+      [
+        "hillitä",
+        2
+      ],
+      [
+        "ryhtyä",
+        2
+      ],
+      [
+        "valmistella",
+        2
+      ],
+      [
+        "parantaa",
+        2
+      ],
+      [
+        "kiinnittää",
+        2
+      ],
+      [
+        "valmistaa",
+        2
+      ],
+      [
+        "vaarantaa",
+        1
+      ],
+      [
+        "supistaa",
+        1
+      ],
+      [
+        "hoitaa",
+        1
+      ],
+      [
+        "kantaa",
+        1
+      ],
+      [
+        "noudattaa",
+        1
+      ],
+      [
+        "jatkaa",
+        1
+      ],
+      [
+        "toimia",
+        1
+      ]
+    ],
+    "top_adjs": [
+      [
+        "taloudellinen",
+        3
+      ],
+      [
+        "sosiaalinen",
+        2
+      ],
+      [
+        "sivistyksellinen",
+        2
+      ],
+      [
+        "aktiivinen",
+        2
+      ],
+      [
+        "kansainvälinen",
+        2
+      ],
+      [
+        "eritty",
+        2
+      ],
+      [
+        "tietoinen",
+        1
+      ],
+      [
+        "hyvä",
+        1
+      ],
+      [
+        "vastuuntuntoinen",
+        1
+      ],
+      [
+        "hallittu",
+        1
+      ]
+    ],
+    "_builder_count": 4,
+    "_hospice_count": 6,
+    "_intent_count": 10,
+    "_mechanism_count": 3,
+    "_procrastination_count": 1
+  },
+  {
+    "number": 60,
+    "name": "Sorsa_II",
+    "year": 1977,
+    "total_tokens": 515,
+    "n_verbs": 104,
+    "n_nouns": 211,
+    "n_adjs": 88,
+    "n_passive": 25,
+    "passive_ratio": 0.2403846153846154,
+    "noun_verb_ratio": 2.0288461538461537,
+    "adj_per_10k": 1708.7378640776699,
+    "verb_per_10k": 2019.4174757281553,
+    "noun_per_10k": 4097.0873786407765,
+    "procrastination_per_10k": 19.41747572815534,
+    "procrastination_passive_per_10k": 0.0,
+    "builder_per_10k": 291.2621359223301,
+    "hospice_per_10k": 155.3398058252427,
+    "builder_hospice_ratio": 1.875,
+    "intent_per_10k": 330.0970873786408,
+    "mechanism_per_10k": 38.83495145631068,
+    "intent_mechanism_ratio": 8.5,
+    "hallitus_subject_per_10k": 271.84466019417476,
+    "unique_verb_lemmas": 55,
+    "unique_noun_lemmas": 137,
+    "top_verbs": [
+      [
+        "kehittää",
+        8
+      ],
+      [
+        "olla",
+        6
+      ],
+      [
+        "turvata",
+        6
+      ],
+      [
+        "pyrkiä",
+        5
+      ],
+      [
+        "toteuttaa",
+        5
+      ],
+      [
+        "parantaa",
+        5
+      ],
+      [
+        "noudattaa",
+        3
+      ],
+      [
+        "edistää",
+        3
+      ],
+      [
+        "tukea",
+        3
+      ],
+      [
+        "edellyttää",
+        3
+      ],
+      [
+        "vähentää",
+        3
+      ],
+      [
+        "kiinnittää",
+        3
+      ],
+      [
+        "voida",
+        2
+      ],
+      [
+        "rakentaa",
+        2
+      ],
+      [
+        "elvyttää",
+        2
+      ],
+      [
+        "ryhtyä",
+        2
+      ],
+      [
+        "rahoittaa",
+        2
+      ],
+      [
+        "korottaa",
+        2
+      ],
+      [
+        "tehostaa",
+        2
+      ],
+      [
+        "harjoittaa",
+        2
+      ]
+    ],
+    "top_adjs": [
+      [
+        "tehokas",
+        4
+      ],
+      [
+        "taloudellinen",
+        4
+      ],
+      [
+        "kansainvälinen",
+        3
+      ],
+      [
+        "tärkeä",
+        3
+      ],
+      [
+        "eritty",
+        3
+      ],
+      [
+        "mahdollinen",
+        3
+      ],
+      [
+        "hyväksytty",
+        2
+      ],
+      [
+        "uusi",
+        2
+      ],
+      [
+        "pieni",
+        2
+      ],
+      [
+        "alueellinen",
+        2
+      ]
+    ],
+    "_builder_count": 15,
+    "_hospice_count": 8,
+    "_intent_count": 17,
+    "_mechanism_count": 2,
+    "_procrastination_count": 1
+  },
+  {
+    "number": 61,
+    "name": "Koivisto_II",
+    "year": 1979,
+    "total_tokens": 1112,
+    "n_verbs": 219,
+    "n_nouns": 536,
+    "n_adjs": 134,
+    "n_passive": 98,
+    "passive_ratio": 0.4474885844748858,
+    "noun_verb_ratio": 2.4474885844748857,
+    "adj_per_10k": 1205.0359712230215,
+    "verb_per_10k": 1969.4244604316546,
+    "noun_per_10k": 4820.143884892086,
+    "procrastination_per_10k": 53.9568345323741,
+    "procrastination_passive_per_10k": 44.96402877697842,
+    "builder_per_10k": 395.68345323741005,
+    "hospice_per_10k": 224.82014388489208,
+    "builder_hospice_ratio": 1.76,
+    "intent_per_10k": 395.68345323741005,
+    "mechanism_per_10k": 53.9568345323741,
+    "intent_mechanism_ratio": 7.333333333333333,
+    "hallitus_subject_per_10k": 260.7913669064748,
+    "unique_verb_lemmas": 74,
+    "unique_noun_lemmas": 337,
+    "top_verbs": [
+      [
+        "kehittää",
+        22
+      ],
+      [
+        "parantaa",
+        18
+      ],
+      [
+        "turvata",
+        14
+      ],
+      [
+        "toteuttaa",
+        11
+      ],
+      [
+        "lisätä",
+        10
+      ],
+      [
+        "jatkaa",
+        10
+      ],
+      [
+        "uudistaa",
+        9
+      ],
+      [
+        "tehostaa",
+        7
+      ],
+      [
+        "pyrkiä",
+        6
+      ],
+      [
+        "edistää",
+        6
+      ],
+      [
+        "olla",
+        6
+      ],
+      [
+        "selvittää",
+        6
+      ],
+      [
+        "ottaa",
+        5
+      ],
+      [
+        "kiinnittää",
+        5
+      ],
+      [
+        "laatia",
+        5
+      ],
+      [
+        "tukea",
+        4
+      ],
+      [
+        "antaa",
+        4
+      ],
+      [
+        "hillitä",
+        3
+      ],
+      [
+        "poistaa",
+        3
+      ],
+      [
+        "helpottaa",
+        3
+      ]
+    ],
+    "top_adjs": [
+      [
+        "erityinen",
+        6
+      ],
+      [
+        "pieni",
+        5
+      ],
+      [
+        "hyvä",
+        4
+      ],
+      [
+        "tärkeä",
+        4
+      ],
+      [
+        "julkinen",
+        4
+      ],
+      [
+        "eritty",
+        4
+      ],
+      [
+        "koskeva",
+        4
+      ],
+      [
+        "aktiivinen",
+        3
+      ],
+      [
+        "mukainen",
+        3
+      ],
+      [
+        "taloudellinen",
+        3
+      ]
+    ],
+    "_builder_count": 44,
+    "_hospice_count": 25,
+    "_intent_count": 44,
+    "_mechanism_count": 6,
+    "_procrastination_count": 6
+  },
+  {
+    "number": 62,
+    "name": "Sorsa_III",
+    "year": 1982,
+    "total_tokens": 901,
+    "n_verbs": 170,
+    "n_nouns": 434,
+    "n_adjs": 111,
+    "n_passive": 42,
+    "passive_ratio": 0.24705882352941178,
+    "noun_verb_ratio": 2.552941176470588,
+    "adj_per_10k": 1231.9644839067703,
+    "verb_per_10k": 1886.7924528301887,
+    "noun_per_10k": 4816.870144284128,
+    "procrastination_per_10k": 66.59267480577137,
+    "procrastination_passive_per_10k": 44.39511653718091,
+    "builder_per_10k": 188.67924528301887,
+    "hospice_per_10k": 110.98779134295228,
+    "builder_hospice_ratio": 1.7,
+    "intent_per_10k": 310.7658157602664,
+    "mechanism_per_10k": 66.59267480577137,
+    "intent_mechanism_ratio": 4.666666666666667,
+    "hallitus_subject_per_10k": 210.87680355160933,
+    "unique_verb_lemmas": 74,
+    "unique_noun_lemmas": 264,
+    "top_verbs": [
+      [
+        "olla",
+        17
+      ],
+      [
+        "kehittää",
+        8
+      ],
+      [
+        "lisätä",
+        6
+      ],
+      [
+        "parantaa",
+        6
+      ],
+      [
+        "toteuttaa",
+        6
+      ],
+      [
+        "tukea",
+        6
+      ],
+      [
+        "selvittää",
+        6
+      ],
+      [
+        "pyrkiä",
+        5
+      ],
+      [
+        "edistää",
+        5
+      ],
+      [
+        "turvata",
+        5
+      ],
+      [
+        "ryhtyä",
+        5
+      ],
+      [
+        "alentaa",
+        5
+      ],
+      [
+        "voida",
+        4
+      ],
+      [
+        "noudattaa",
+        3
+      ],
+      [
+        "pitää",
+        3
+      ],
+      [
+        "jatkaa",
+        3
+      ],
+      [
+        "hidastaa",
+        3
+      ],
+      [
+        "luoda",
+        3
+      ],
+      [
+        "osoittaa",
+        3
+      ],
+      [
+        "hyväksyä",
+        2
+      ]
+    ],
+    "top_adjs": [
+      [
+        "erityinen",
+        5
+      ],
+      [
+        "aktiivinen",
+        3
+      ],
+      [
+        "hyvä",
+        3
+      ],
+      [
+        "alueellinen",
+        3
+      ],
+      [
+        "uusi",
+        3
+      ],
+      [
+        "tehtävä",
+        3
+      ],
+      [
+        "liittyvä",
+        3
+      ],
+      [
+        "mukainen",
+        2
+      ],
+      [
+        "sosiaalinen",
+        2
+      ],
+      [
+        "taloudellinen",
+        2
+      ]
+    ],
+    "_builder_count": 17,
+    "_hospice_count": 10,
+    "_intent_count": 28,
+    "_mechanism_count": 6,
+    "_procrastination_count": 6
+  },
+  {
+    "number": 63,
+    "name": "Sorsa_IV",
+    "year": 1983,
+    "total_tokens": 1871,
+    "n_verbs": 402,
+    "n_nouns": 902,
+    "n_adjs": 215,
+    "n_passive": 165,
+    "passive_ratio": 0.41044776119402987,
+    "noun_verb_ratio": 2.243781094527363,
+    "adj_per_10k": 1149.1181186531267,
+    "verb_per_10k": 2148.583645109567,
+    "noun_per_10k": 4820.951362907536,
+    "procrastination_per_10k": 85.51576696953501,
+    "procrastination_passive_per_10k": 74.82629609834314,
+    "builder_per_10k": 384.8209513629075,
+    "hospice_per_10k": 197.7552111170497,
+    "builder_hospice_ratio": 1.945945945945946,
+    "intent_per_10k": 304.64991982896845,
+    "mechanism_per_10k": 96.20523784072688,
+    "intent_mechanism_ratio": 3.1666666666666665,
+    "hallitus_subject_per_10k": 176.37626937466595,
+    "unique_verb_lemmas": 115,
+    "unique_noun_lemmas": 510,
+    "top_verbs": [
+      [
+        "kehittää",
+        44
+      ],
+      [
+        "parantaa",
+        22
+      ],
+      [
+        "turvata",
+        19
+      ],
+      [
+        "selvittää",
+        16
+      ],
+      [
+        "antaa",
+        15
+      ],
+      [
+        "olla",
+        15
+      ],
+      [
+        "toteuttaa",
+        12
+      ],
+      [
+        "tehostaa",
+        12
+      ],
+      [
+        "lisätä",
+        11
+      ],
+      [
+        "edistää",
+        10
+      ],
+      [
+        "voida",
+        10
+      ],
+      [
+        "tukea",
+        8
+      ],
+      [
+        "uudistaa",
+        8
+      ],
+      [
+        "jatkaa",
+        7
+      ],
+      [
+        "ottaa",
+        7
+      ],
+      [
+        "ryhtyä",
+        7
+      ],
+      [
+        "luoda",
+        7
+      ],
+      [
+        "kiinnittää",
+        6
+      ],
+      [
+        "pyrkiä",
+        6
+      ],
+      [
+        "toimia",
+        5
+      ]
+    ],
+    "top_adjs": [
+      [
+        "uusi",
+        7
+      ],
+      [
+        "taloudellinen",
+        7
+      ],
+      [
+        "erityinen",
+        7
+      ],
+      [
+        "oleva",
+        6
+      ],
+      [
+        "eri",
+        5
+      ],
+      [
+        "kansainvälinen",
+        4
+      ],
+      [
+        "julkinen",
+        4
+      ],
+      [
+        "joustava",
+        4
+      ],
+      [
+        "alueellinen",
+        4
+      ],
+      [
+        "tarvittava",
+        4
+      ]
+    ],
+    "_builder_count": 72,
+    "_hospice_count": 37,
+    "_intent_count": 57,
+    "_mechanism_count": 18,
+    "_procrastination_count": 16
+  },
+  {
+    "number": 64,
+    "name": "Holkeri",
+    "year": 1987,
+    "total_tokens": 2944,
+    "n_verbs": 640,
+    "n_nouns": 1401,
+    "n_adjs": 358,
+    "n_passive": 247,
+    "passive_ratio": 0.3859375,
+    "noun_verb_ratio": 2.1890625,
+    "adj_per_10k": 1216.0326086956522,
+    "verb_per_10k": 2173.913043478261,
+    "noun_per_10k": 4758.83152173913,
+    "procrastination_per_10k": 74.72826086956522,
+    "procrastination_passive_per_10k": 67.93478260869566,
+    "builder_per_10k": 360.05434782608694,
+    "hospice_per_10k": 129.07608695652175,
+    "builder_hospice_ratio": 2.789473684210526,
+    "intent_per_10k": 336.27717391304344,
+    "mechanism_per_10k": 64.53804347826087,
+    "intent_mechanism_ratio": 5.2105263157894735,
+    "hallitus_subject_per_10k": 180.02717391304347,
+    "unique_verb_lemmas": 175,
+    "unique_noun_lemmas": 759,
+    "top_verbs": [
+      [
+        "kehittää",
+        52
+      ],
+      [
+        "olla",
+        31
+      ],
+      [
+        "parantaa",
+        31
+      ],
+      [
+        "lisätä",
+        28
+      ],
+      [
+        "selvittää",
+        22
+      ],
+      [
+        "toteuttaa",
+        18
+      ],
+      [
+        "edistää",
+        18
+      ],
+      [
+        "uudistaa",
+        18
+      ],
+      [
+        "tehostaa",
+        18
+      ],
+      [
+        "ottaa",
+        13
+      ],
+      [
+        "tukea",
+        13
+      ],
+      [
+        "vahvistaa",
+        11
+      ],
+      [
+        "turvata",
+        11
+      ],
+      [
+        "toimia",
+        10
+      ],
+      [
+        "antaa",
+        10
+      ],
+      [
+        "kiinnittää",
+        10
+      ],
+      [
+        "pyrkiä",
+        9
+      ],
+      [
+        "ryhtyä",
+        9
+      ],
+      [
+        "laajentaa",
+        8
+      ],
+      [
+        "jatkaa",
+        7
+      ]
+    ],
+    "top_adjs": [
+      [
+        "kansainvälinen",
+        17
+      ],
+      [
+        "eri",
+        13
+      ],
+      [
+        "koskeva",
+        13
+      ],
+      [
+        "uusi",
+        12
+      ],
+      [
+        "erityinen",
+        10
+      ],
+      [
+        "alueellinen",
+        10
+      ],
+      [
+        "eritty",
+        9
+      ],
+      [
+        "taloudellinen",
+        8
+      ],
+      [
+        "tärkeä",
+        7
+      ],
+      [
+        "kansallinen",
+        6
+      ]
+    ],
+    "_builder_count": 106,
+    "_hospice_count": 38,
+    "_intent_count": 99,
+    "_mechanism_count": 19,
+    "_procrastination_count": 22
+  },
+  {
+    "number": 65,
+    "name": "Aho",
+    "year": 1991,
+    "total_tokens": 2766,
+    "n_verbs": 562,
+    "n_nouns": 1340,
+    "n_adjs": 352,
+    "n_passive": 212,
+    "passive_ratio": 0.37722419928825623,
+    "noun_verb_ratio": 2.3843416370106763,
+    "adj_per_10k": 1272.5958062183659,
+    "verb_per_10k": 2031.814895155459,
+    "noun_per_10k": 4844.5408532176425,
+    "procrastination_per_10k": 65.0759219088937,
+    "procrastination_passive_per_10k": 39.76861894432393,
+    "builder_per_10k": 274.76500361532896,
+    "hospice_per_10k": 209.68908170643527,
+    "builder_hospice_ratio": 1.3103448275862069,
+    "intent_per_10k": 372.3788864786696,
+    "mechanism_per_10k": 93.99855386840203,
+    "intent_mechanism_ratio": 3.9615384615384617,
+    "hallitus_subject_per_10k": 227.765726681128,
+    "unique_verb_lemmas": 158,
+    "unique_noun_lemmas": 736,
+    "top_verbs": [
+      [
+        "kehittää",
+        37
+      ],
+      [
+        "olla",
+        36
+      ],
+      [
+        "turvata",
+        33
+      ],
+      [
+        "parantaa",
+        30
+      ],
+      [
+        "lisätä",
+        23
+      ],
+      [
+        "edistää",
+        21
+      ],
+      [
+        "uudistaa",
+        20
+      ],
+      [
+        "pyrkiä",
+        17
+      ],
+      [
+        "ottaa",
+        14
+      ],
+      [
+        "tehostaa",
+        13
+      ],
+      [
+        "selvittää",
+        13
+      ],
+      [
+        "tukea",
+        12
+      ],
+      [
+        "toteuttaa",
+        11
+      ],
+      [
+        "jatkaa",
+        10
+      ],
+      [
+        "vahvistaa",
+        8
+      ],
+      [
+        "vähentää",
+        8
+      ],
+      [
+        "kiinnittää",
+        7
+      ],
+      [
+        "pitää",
+        6
+      ],
+      [
+        "voida",
+        6
+      ],
+      [
+        "alentaa",
+        6
+      ]
+    ],
+    "top_adjs": [
+      [
+        "kansainvälinen",
+        19
+      ],
+      [
+        "taloudellinen",
+        13
+      ],
+      [
+        "alueellinen",
+        9
+      ],
+      [
+        "koskeva",
+        8
+      ],
+      [
+        "sosiaalinen",
+        8
+      ],
+      [
+        "erityinen",
+        7
+      ],
+      [
+        "mahdollinen",
+        7
+      ],
+      [
+        "eritty",
+        6
+      ],
+      [
+        "julkinen",
+        6
+      ],
+      [
+        "välinen",
+        5
+      ]
+    ],
+    "_builder_count": 76,
+    "_hospice_count": 58,
+    "_intent_count": 103,
+    "_mechanism_count": 26,
+    "_procrastination_count": 18
+  },
+  {
+    "number": 66,
+    "name": "Lipponen",
+    "year": 1995,
+    "total_tokens": 3894,
+    "n_verbs": 762,
+    "n_nouns": 1875,
+    "n_adjs": 501,
+    "n_passive": 245,
+    "passive_ratio": 0.3215223097112861,
+    "noun_verb_ratio": 2.4606299212598426,
+    "adj_per_10k": 1286.5947611710324,
+    "verb_per_10k": 1956.8567026194144,
+    "noun_per_10k": 4815.100154083205,
+    "procrastination_per_10k": 48.79301489470981,
+    "procrastination_passive_per_10k": 33.38469440164355,
+    "builder_per_10k": 218.28454031843862,
+    "hospice_per_10k": 161.78736517719568,
+    "builder_hospice_ratio": 1.3492063492063493,
+    "intent_per_10k": 279.9178222907036,
+    "mechanism_per_10k": 79.60965588084233,
+    "intent_mechanism_ratio": 3.5161290322580645,
+    "hallitus_subject_per_10k": 208.01232665639446,
+    "unique_verb_lemmas": 213,
+    "unique_noun_lemmas": 853,
+    "top_verbs": [
+      [
+        "olla",
+        53
+      ],
+      [
+        "kehittää",
+        44
+      ],
+      [
+        "edistää",
+        40
+      ],
+      [
+        "turvata",
+        25
+      ],
+      [
+        "tukea",
+        25
+      ],
+      [
+        "parantaa",
+        24
+      ],
+      [
+        "toteuttaa",
+        18
+      ],
+      [
+        "lisätä",
+        17
+      ],
+      [
+        "ottaa",
+        16
+      ],
+      [
+        "selvittää",
+        15
+      ],
+      [
+        "vahvistaa",
+        14
+      ],
+      [
+        "toimia",
+        13
+      ],
+      [
+        "tehostaa",
+        12
+      ],
+      [
+        "uudistaa",
+        12
+      ],
+      [
+        "vähentää",
+        11
+      ],
+      [
+        "jatkaa",
+        11
+      ],
+      [
+        "voida",
+        9
+      ],
+      [
+        "tehdä",
+        9
+      ],
+      [
+        "antaa",
+        8
+      ],
+      [
+        "nostaa",
+        8
+      ]
+    ],
+    "top_adjs": [
+      [
+        "kansainvälinen",
+        17
+      ],
+      [
+        "erityinen",
+        16
+      ],
+      [
+        "kansallinen",
+        16
+      ],
+      [
+        "kestävä",
+        15
+      ],
+      [
+        "taloudellinen",
+        15
+      ],
+      [
+        "aktiivinen",
+        13
+      ],
+      [
+        "eri",
+        11
+      ],
+      [
+        "uusi",
+        9
+      ],
+      [
+        "mahdollinen",
+        9
+      ],
+      [
+        "julkinen",
+        8
+      ]
+    ],
+    "_builder_count": 85,
+    "_hospice_count": 63,
+    "_intent_count": 109,
+    "_mechanism_count": 31,
+    "_procrastination_count": 19
+  },
+  {
+    "number": 67,
+    "name": "Lipponen_II",
+    "year": 1999,
+    "total_tokens": 6752,
+    "n_verbs": 1361,
+    "n_nouns": 3176,
+    "n_adjs": 896,
+    "n_passive": 456,
+    "passive_ratio": 0.33504775900073475,
+    "noun_verb_ratio": 2.3335782512858194,
+    "adj_per_10k": 1327.0142180094788,
+    "verb_per_10k": 2015.6990521327014,
+    "noun_per_10k": 4703.791469194312,
+    "procrastination_per_10k": 60.72274881516588,
+    "procrastination_passive_per_10k": 47.39336492890995,
+    "builder_per_10k": 262.1445497630332,
+    "hospice_per_10k": 196.97867298578197,
+    "builder_hospice_ratio": 1.330827067669173,
+    "intent_per_10k": 305.0947867298578,
+    "mechanism_per_10k": 42.95023696682465,
+    "intent_mechanism_ratio": 7.103448275862069,
+    "hallitus_subject_per_10k": 170.31990521327012,
+    "unique_verb_lemmas": 271,
+    "unique_noun_lemmas": 1385,
+    "top_verbs": [
+      [
+        "kehittää",
+        97
+      ],
+      [
+        "olla",
+        90
+      ],
+      [
+        "edistää",
+        69
+      ],
+      [
+        "turvata",
+        49
+      ],
+      [
+        "parantaa",
+        48
+      ],
+      [
+        "tukea",
+        43
+      ],
+      [
+        "vahvistaa",
+        39
+      ],
+      [
+        "selvittää",
+        35
+      ],
+      [
+        "toteuttaa",
+        33
+      ],
+      [
+        "ottaa",
+        27
+      ],
+      [
+        "lisätä",
+        26
+      ],
+      [
+        "tehostaa",
+        22
+      ],
+      [
+        "jatkaa",
+        22
+      ],
+      [
+        "uudistaa",
+        20
+      ],
+      [
+        "toimia",
+        19
+      ],
+      [
+        "pyrkiä",
+        19
+      ],
+      [
+        "osata",
+        17
+      ],
+      [
+        "vähentää",
+        15
+      ],
+      [
+        "luoda",
+        15
+      ],
+      [
+        "kiinnittää",
+        13
+      ]
+    ],
+    "top_adjs": [
+      [
+        "kansainvälinen",
+        35
+      ],
+      [
+        "erityinen",
+        28
+      ],
+      [
+        "uusi",
+        26
+      ],
+      [
+        "hyvä",
+        21
+      ],
+      [
+        "kansallinen",
+        21
+      ],
+      [
+        "eri",
+        19
+      ],
+      [
+        "julkinen",
+        18
+      ],
+      [
+        "mukainen",
+        17
+      ],
+      [
+        "aktiivinen",
+        15
+      ],
+      [
+        "taloudellinen",
+        14
+      ]
+    ],
+    "_builder_count": 177,
+    "_hospice_count": 133,
+    "_intent_count": 206,
+    "_mechanism_count": 29,
+    "_procrastination_count": 41
+  },
+  {
+    "number": 68,
+    "name": "Jäätteenmäki",
+    "year": 2003,
+    "total_tokens": 12626,
+    "n_verbs": 2314,
+    "n_nouns": 5409,
+    "n_adjs": 1470,
+    "n_passive": 819,
+    "passive_ratio": 0.3539325842696629,
+    "noun_verb_ratio": 2.337510803802939,
+    "adj_per_10k": 1164.264216695707,
+    "verb_per_10k": 1832.7261207033107,
+    "noun_per_10k": 4284.017107555837,
+    "procrastination_per_10k": 61.77728496752732,
+    "procrastination_passive_per_10k": 54.6491367020434,
+    "builder_per_10k": 231.26881039125615,
+    "hospice_per_10k": 158.40329478853158,
+    "builder_hospice_ratio": 1.46,
+    "intent_per_10k": 266.1175352447331,
+    "mechanism_per_10k": 30.88864248376366,
+    "intent_mechanism_ratio": 8.615384615384615,
+    "hallitus_subject_per_10k": 119.59448756534137,
+    "unique_verb_lemmas": 350,
+    "unique_noun_lemmas": 1949,
+    "top_verbs": [
+      [
+        "olla",
+        190
+      ],
+      [
+        "kehittää",
+        144
+      ],
+      [
+        "edistää",
+        98
+      ],
+      [
+        "turvata",
+        82
+      ],
+      [
+        "lisätä",
+        79
+      ],
+      [
+        "tukea",
+        67
+      ],
+      [
+        "parantaa",
+        65
+      ],
+      [
+        "vahvistaa",
+        61
+      ],
+      [
+        "toteuttaa",
+        57
+      ],
+      [
+        "ottaa",
+        54
+      ],
+      [
+        "selvittää",
+        49
+      ],
+      [
+        "uudistaa",
+        46
+      ],
+      [
+        "tehostaa",
+        39
+      ],
+      [
+        "voida",
+        38
+      ],
+      [
+        "tulla",
+        30
+      ],
+      [
+        "vähentää",
+        28
+      ],
+      [
+        "jatkaa",
+        27
+      ],
+      [
+        "toimia",
+        26
+      ],
+      [
+        "huolehtia",
+        26
+      ],
+      [
+        "pyrkiä",
+        25
+      ]
+    ],
+    "top_adjs": [
+      [
+        "uusi",
+        46
+      ],
+      [
+        "hyvä",
+        39
+      ],
+      [
+        "kansainvälinen",
+        37
+      ],
+      [
+        "julkinen",
+        37
+      ],
+      [
+        "koskeva",
+        32
+      ],
+      [
+        "kansallinen",
+        31
+      ],
+      [
+        "erityinen",
+        28
+      ],
+      [
+        "välinen",
+        27
+      ],
+      [
+        "taloudellinen",
+        26
+      ],
+      [
+        "eri",
+        26
+      ]
+    ],
+    "_builder_count": 292,
+    "_hospice_count": 200,
+    "_intent_count": 336,
+    "_mechanism_count": 39,
+    "_procrastination_count": 78
+  },
+  {
+    "number": 69,
+    "name": "Vanhanen",
+    "year": 2003,
+    "total_tokens": 12547,
+    "n_verbs": 2292,
+    "n_nouns": 5306,
+    "n_adjs": 1432,
+    "n_passive": 812,
+    "passive_ratio": 0.3542757417102967,
+    "noun_verb_ratio": 2.3150087260034904,
+    "adj_per_10k": 1141.3086793655852,
+    "verb_per_10k": 1826.7314895991074,
+    "noun_per_10k": 4228.899338487288,
+    "procrastination_per_10k": 66.9482744879254,
+    "procrastination_passive_per_10k": 56.58723200765123,
+    "builder_per_10k": 226.34892803060492,
+    "hospice_per_10k": 161.79166334581973,
+    "builder_hospice_ratio": 1.3990147783251232,
+    "intent_per_10k": 266.9960946839882,
+    "mechanism_per_10k": 29.489120905395712,
+    "intent_mechanism_ratio": 9.054054054054054,
+    "hallitus_subject_per_10k": 116.36247708615606,
+    "unique_verb_lemmas": 338,
+    "unique_noun_lemmas": 1890,
+    "top_verbs": [
+      [
+        "olla",
+        192
+      ],
+      [
+        "kehittää",
+        141
+      ],
+      [
+        "edistää",
+        100
+      ],
+      [
+        "turvata",
+        82
+      ],
+      [
+        "lisätä",
+        77
+      ],
+      [
+        "tukea",
+        69
+      ],
+      [
+        "vahvistaa",
+        63
+      ],
+      [
+        "parantaa",
+        63
+      ],
+      [
+        "toteuttaa",
+        58
+      ],
+      [
+        "selvittää",
+        57
+      ],
+      [
+        "ottaa",
+        54
+      ],
+      [
+        "uudistaa",
+        44
+      ],
+      [
+        "voida",
+        38
+      ],
+      [
+        "tehostaa",
+        36
+      ],
+      [
+        "tulla",
+        31
+      ],
+      [
+        "jatkaa",
+        29
+      ],
+      [
+        "toimia",
+        28
+      ],
+      [
+        "vähentää",
+        26
+      ],
+      [
+        "pyrkiä",
+        25
+      ],
+      [
+        "huolehtia",
+        25
+      ]
+    ],
+    "top_adjs": [
+      [
+        "uusi",
+        45
+      ],
+      [
+        "hyvä",
+        37
+      ],
+      [
+        "kansainvälinen",
+        36
+      ],
+      [
+        "julkinen",
+        35
+      ],
+      [
+        "kansallinen",
+        31
+      ],
+      [
+        "koskeva",
+        31
+      ],
+      [
+        "erityinen",
+        29
+      ],
+      [
+        "eri",
+        28
+      ],
+      [
+        "taloudellinen",
+        27
+      ],
+      [
+        "välinen",
+        25
+      ]
+    ],
+    "_builder_count": 284,
+    "_hospice_count": 203,
+    "_intent_count": 335,
+    "_mechanism_count": 37,
+    "_procrastination_count": 84
+  },
+  {
+    "number": 70,
+    "name": "Vanhanen_II",
+    "year": 2007,
+    "total_tokens": 15689,
+    "n_verbs": 2875,
+    "n_nouns": 6913,
+    "n_adjs": 1792,
+    "n_passive": 1000,
+    "passive_ratio": 0.34782608695652173,
+    "noun_verb_ratio": 2.404521739130435,
+    "adj_per_10k": 1142.2015424819938,
+    "verb_per_10k": 1832.4941041494042,
+    "noun_per_10k": 4406.271910255593,
+    "procrastination_per_10k": 58.00242207916375,
+    "procrastination_passive_per_10k": 49.71636178214035,
+    "builder_per_10k": 214.800178468991,
+    "hospice_per_10k": 171.4577092230225,
+    "builder_hospice_ratio": 1.2527881040892193,
+    "intent_per_10k": 267.0660972656001,
+    "mechanism_per_10k": 41.430301485116956,
+    "intent_mechanism_ratio": 6.446153846153846,
+    "hallitus_subject_per_10k": 129.39001848428836,
+    "unique_verb_lemmas": 374,
+    "unique_noun_lemmas": 2303,
+    "top_verbs": [
+      [
+        "olla",
+        217
+      ],
+      [
+        "kehittää",
+        144
+      ],
+      [
+        "edistää",
+        125
+      ],
+      [
+        "parantaa",
+        111
+      ],
+      [
+        "turvata",
+        88
+      ],
+      [
+        "lisätä",
+        82
+      ],
+      [
+        "tukea",
+        75
+      ],
+      [
+        "vahvistaa",
+        70
+      ],
+      [
+        "uudistaa",
+        69
+      ],
+      [
+        "selvittää",
+        60
+      ],
+      [
+        "toteuttaa",
+        59
+      ],
+      [
+        "toimia",
+        54
+      ],
+      [
+        "jatkaa",
+        49
+      ],
+      [
+        "varmistaa",
+        40
+      ],
+      [
+        "voida",
+        38
+      ],
+      [
+        "ottaa",
+        37
+      ],
+      [
+        "vähentää",
+        34
+      ],
+      [
+        "siirtää",
+        30
+      ],
+      [
+        "osata",
+        29
+      ],
+      [
+        "arvioida",
+        29
+      ]
+    ],
+    "top_adjs": [
+      [
+        "erityinen",
+        46
+      ],
+      [
+        "uusi",
+        38
+      ],
+      [
+        "hyvä",
+        36
+      ],
+      [
+        "julkinen",
+        33
+      ],
+      [
+        "eri",
+        32
+      ],
+      [
+        "kansainvälinen",
+        31
+      ],
+      [
+        "kansallinen",
+        30
+      ],
+      [
+        "tärkeä",
+        27
+      ],
+      [
+        "aktiivinen",
+        25
+      ],
+      [
+        "koskeva",
+        24
+      ]
+    ],
+    "_builder_count": 337,
+    "_hospice_count": 269,
+    "_intent_count": 419,
+    "_mechanism_count": 65,
+    "_procrastination_count": 91
+  },
+  {
+    "number": 72,
+    "name": "Katainen",
+    "year": 2011,
+    "total_tokens": 27419,
+    "n_verbs": 5048,
+    "n_nouns": 12025,
+    "n_adjs": 3198,
+    "n_passive": 1761,
+    "passive_ratio": 0.34885103011093505,
+    "noun_verb_ratio": 2.382131537242472,
+    "adj_per_10k": 1166.3445056347787,
+    "verb_per_10k": 1841.0591195886063,
+    "noun_per_10k": 4385.64499069988,
+    "procrastination_per_10k": 69.29501440606879,
+    "procrastination_passive_per_10k": 56.530143331266636,
+    "builder_per_10k": 200.59083117546228,
+    "hospice_per_10k": 168.8610087895255,
+    "builder_hospice_ratio": 1.187904967602592,
+    "intent_per_10k": 227.57941573361538,
+    "mechanism_per_10k": 36.10634961158321,
+    "intent_mechanism_ratio": 6.303030303030303,
+    "hallitus_subject_per_10k": 84.61285969583135,
+    "unique_verb_lemmas": 493,
+    "unique_noun_lemmas": 3440,
+    "top_verbs": [
+      [
+        "olla",
+        426
+      ],
+      [
+        "kehittää",
+        265
+      ],
+      [
+        "edistää",
+        195
+      ],
+      [
+        "vahvistaa",
+        150
+      ],
+      [
+        "parantaa",
+        139
+      ],
+      [
+        "tukea",
+        133
+      ],
+      [
+        "selvittää",
+        119
+      ],
+      [
+        "turvata",
+        111
+      ],
+      [
+        "lisätä",
+        110
+      ],
+      [
+        "uudistaa",
+        95
+      ],
+      [
+        "ottaa",
+        95
+      ],
+      [
+        "toimia",
+        93
+      ],
+      [
+        "varmistaa",
+        77
+      ],
+      [
+        "jatkaa",
+        74
+      ],
+      [
+        "voida",
+        73
+      ],
+      [
+        "tehdä",
+        65
+      ],
+      [
+        "toteuttaa",
+        64
+      ],
+      [
+        "tehostaa",
+        62
+      ],
+      [
+        "vähentää",
+        61
+      ],
+      [
+        "arvioida",
+        55
+      ]
+    ],
+    "top_adjs": [
+      [
+        "uusi",
+        79
+      ],
+      [
+        "kansainvälinen",
+        77
+      ],
+      [
+        "kestävä",
+        74
+      ],
+      [
+        "julkinen",
+        70
+      ],
+      [
+        "kansallinen",
+        70
+      ],
+      [
+        "hyvä",
+        68
+      ],
+      [
+        "aktiivinen",
+        49
+      ],
+      [
+        "erityinen",
+        48
+      ],
+      [
+        "oleva",
+        46
+      ],
+      [
+        "tärkeä",
+        45
+      ]
+    ],
+    "_builder_count": 550,
+    "_hospice_count": 463,
+    "_intent_count": 624,
+    "_mechanism_count": 99,
+    "_procrastination_count": 190
+  },
+  {
+    "number": 74,
+    "name": "Sipilä",
+    "year": 2015,
+    "total_tokens": 15645,
+    "n_verbs": 2679,
+    "n_nouns": 6726,
+    "n_adjs": 1710,
+    "n_passive": 799,
+    "passive_ratio": 0.2982456140350877,
+    "noun_verb_ratio": 2.5106382978723403,
+    "adj_per_10k": 1093.000958772771,
+    "verb_per_10k": 1712.3681687440076,
+    "noun_per_10k": 4299.137104506232,
+    "procrastination_per_10k": 28.763183125599234,
+    "procrastination_passive_per_10k": 23.010546500479386,
+    "builder_per_10k": 116.331096196868,
+    "hospice_per_10k": 88.84627676573986,
+    "builder_hospice_ratio": 1.3093525179856116,
+    "intent_per_10k": 134.86736976669863,
+    "mechanism_per_10k": 62.000639181847234,
+    "intent_mechanism_ratio": 2.1752577319587627,
+    "hallitus_subject_per_10k": 77.34100351550016,
+    "unique_verb_lemmas": 425,
+    "unique_noun_lemmas": 2165,
+    "top_verbs": [
+      [
+        "olla",
+        315
+      ],
+      [
+        "voida",
+        77
+      ],
+      [
+        "tehdä",
+        76
+      ],
+      [
+        "vahvistaa",
+        70
+      ],
+      [
+        "edistää",
+        62
+      ],
+      [
+        "lisätä",
+        62
+      ],
+      [
+        "tulla",
+        55
+      ],
+      [
+        "kehittää",
+        45
+      ],
+      [
+        "uudistaa",
+        44
+      ],
+      [
+        "tukea",
+        39
+      ],
+      [
+        "toteuttaa",
+        38
+      ],
+      [
+        "vähentää",
+        38
+      ],
+      [
+        "parantaa",
+        37
+      ],
+      [
+        "ottaa",
+        34
+      ],
+      [
+        "muuttaa",
+        32
+      ],
+      [
+        "edellyttää",
+        30
+      ],
+      [
+        "mennä",
+        25
+      ],
+      [
+        "arvioida",
+        24
+      ],
+      [
+        "hyödyntää",
+        22
+      ],
+      [
+        "vastata",
+        22
+      ]
+    ],
+    "top_adjs": [
+      [
+        "julkinen",
+        75
+      ],
+      [
+        "uusi",
+        40
+      ],
+      [
+        "tehtävä",
+        40
+      ],
+      [
+        "hyvä",
+        32
+      ],
+      [
+        "kansainvälinen",
+        27
+      ],
+      [
+        "oleva",
+        25
+      ],
+      [
+        "lyhyt",
+        23
+      ],
+      [
+        "kansallinen",
+        18
+      ],
+      [
+        "vastaava",
+        17
+      ],
+      [
+        "yksityinen",
+        17
+      ]
+    ],
+    "_builder_count": 182,
+    "_hospice_count": 139,
+    "_intent_count": 211,
+    "_mechanism_count": 97,
+    "_procrastination_count": 45
+  },
+  {
+    "number": 75,
+    "name": "Rinne",
+    "year": 2019,
+    "total_tokens": 38677,
+    "n_verbs": 6811,
+    "n_nouns": 16525,
+    "n_adjs": 5270,
+    "n_passive": 2366,
+    "passive_ratio": 0.3473792394655704,
+    "noun_verb_ratio": 2.4262222874761417,
+    "adj_per_10k": 1362.56690022494,
+    "verb_per_10k": 1760.9949065335989,
+    "noun_per_10k": 4272.565090363782,
+    "procrastination_per_10k": 59.98396980117383,
+    "procrastination_passive_per_10k": 49.641906042350755,
+    "builder_per_10k": 174.0052227421982,
+    "hospice_per_10k": 168.05853608087492,
+    "builder_hospice_ratio": 1.0353846153846153,
+    "intent_per_10k": 193.13804069602088,
+    "mechanism_per_10k": 42.66101300514517,
+    "intent_mechanism_ratio": 4.527272727272727,
+    "hallitus_subject_per_10k": 39.558393877498254,
+    "unique_verb_lemmas": 588,
+    "unique_noun_lemmas": 4002,
+    "top_verbs": [
+      [
+        "olla",
+        659
+      ],
+      [
+        "vahvistaa",
+        271
+      ],
+      [
+        "kehittää",
+        263
+      ],
+      [
+        "edistää",
+        250
+      ],
+      [
+        "tukea",
+        189
+      ],
+      [
+        "ottaa",
+        162
+      ],
+      [
+        "selvittää",
+        150
+      ],
+      [
+        "turvata",
+        137
+      ],
+      [
+        "lisätä",
+        135
+      ],
+      [
+        "parantaa",
+        132
+      ],
+      [
+        "toteuttaa",
+        109
+      ],
+      [
+        "varmistaa",
+        104
+      ],
+      [
+        "uudistaa",
+        98
+      ],
+      [
+        "voida",
+        96
+      ],
+      [
+        "tehdä",
+        95
+      ],
+      [
+        "toimia",
+        82
+      ],
+      [
+        "jatkaa",
+        81
+      ],
+      [
+        "laatia",
+        77
+      ],
+      [
+        "rakentaa",
+        74
+      ],
+      [
+        "tulla",
+        70
+      ]
+    ],
+    "top_adjs": [
+      [
+        "kestävä",
+        234
+      ],
+      [
+        "sosiaalinen",
+        156
+      ],
+      [
+        "taloudellinen",
+        148
+      ],
+      [
+        "kansainvälinen",
+        129
+      ],
+      [
+        "ekologinen",
+        121
+      ],
+      [
+        "uusi",
+        115
+      ],
+      [
+        "osaava",
+        110
+      ],
+      [
+        "julkinen",
+        108
+      ],
+      [
+        "osallistava",
+        106
+      ],
+      [
+        "eri",
+        74
+      ]
+    ],
+    "_builder_count": 673,
+    "_hospice_count": 650,
+    "_intent_count": 747,
+    "_mechanism_count": 165,
+    "_procrastination_count": 232
+  },
+  {
+    "number": 76,
+    "name": "Marin",
+    "year": 2019,
+    "total_tokens": 38735,
+    "n_verbs": 6816,
+    "n_nouns": 16546,
+    "n_adjs": 5290,
+    "n_passive": 2366,
+    "passive_ratio": 0.3471244131455399,
+    "noun_verb_ratio": 2.427523474178404,
+    "adj_per_10k": 1365.689944494643,
+    "verb_per_10k": 1759.648896346973,
+    "noun_per_10k": 4271.589002194398,
+    "procrastination_per_10k": 59.8941525751904,
+    "procrastination_passive_per_10k": 49.56757454498515,
+    "builder_per_10k": 173.74467535820315,
+    "hospice_per_10k": 167.80689299083517,
+    "builder_hospice_ratio": 1.0353846153846153,
+    "intent_per_10k": 192.84884471408287,
+    "mechanism_per_10k": 42.597134374596614,
+    "intent_mechanism_ratio": 4.527272727272727,
+    "hallitus_subject_per_10k": 39.75732541629018,
+    "unique_verb_lemmas": 588,
+    "unique_noun_lemmas": 4005,
+    "top_verbs": [
+      [
+        "olla",
+        662
+      ],
+      [
+        "vahvistaa",
+        271
+      ],
+      [
+        "kehittää",
+        263
+      ],
+      [
+        "edistää",
+        250
+      ],
+      [
+        "tukea",
+        189
+      ],
+      [
+        "ottaa",
+        162
+      ],
+      [
+        "selvittää",
+        150
+      ],
+      [
+        "turvata",
+        137
+      ],
+      [
+        "lisätä",
+        135
+      ],
+      [
+        "parantaa",
+        132
+      ],
+      [
+        "toteuttaa",
+        109
+      ],
+      [
+        "varmistaa",
+        104
+      ],
+      [
+        "uudistaa",
+        98
+      ],
+      [
+        "voida",
+        96
+      ],
+      [
+        "tehdä",
+        95
+      ],
+      [
+        "toimia",
+        82
+      ],
+      [
+        "jatkaa",
+        81
+      ],
+      [
+        "laatia",
+        77
+      ],
+      [
+        "rakentaa",
+        74
+      ],
+      [
+        "tulla",
+        70
+      ]
+    ],
+    "top_adjs": [
+      [
+        "kestävä",
+        236
+      ],
+      [
+        "sosiaalinen",
+        158
+      ],
+      [
+        "taloudellinen",
+        150
+      ],
+      [
+        "kansainvälinen",
+        129
+      ],
+      [
+        "ekologinen",
+        123
+      ],
+      [
+        "uusi",
+        115
+      ],
+      [
+        "osaava",
+        112
+      ],
+      [
+        "osallistava",
+        108
+      ],
+      [
+        "julkinen",
+        108
+      ],
+      [
+        "eri",
+        74
+      ]
+    ],
+    "_builder_count": 673,
+    "_hospice_count": 650,
+    "_intent_count": 747,
+    "_mechanism_count": 165,
+    "_procrastination_count": 232
+  },
+  {
+    "number": 77,
+    "name": "Orpo",
+    "year": 2023,
+    "total_tokens": 51488,
+    "n_verbs": 9425,
+    "n_nouns": 23598,
+    "n_adjs": 6597,
+    "n_passive": 2918,
+    "passive_ratio": 0.30960212201591514,
+    "noun_verb_ratio": 2.503766578249337,
+    "adj_per_10k": 1281.269422001243,
+    "verb_per_10k": 1830.5236171535114,
+    "noun_per_10k": 4583.203853325047,
+    "procrastination_per_10k": 67.00590428837788,
+    "procrastination_passive_per_10k": 47.19546302050963,
+    "builder_per_10k": 138.8673088875078,
+    "hospice_per_10k": 165.47545059042886,
+    "builder_hospice_ratio": 0.8392018779342723,
+    "intent_per_10k": 188.58763206960845,
+    "mechanism_per_10k": 56.90646364201368,
+    "intent_mechanism_ratio": 3.3139931740614332,
+    "hallitus_subject_per_10k": 171.8847110006215,
+    "unique_verb_lemmas": 671,
+    "unique_noun_lemmas": 4958,
+    "top_verbs": [
+      [
+        "olla",
+        827
+      ],
+      [
+        "edistää",
+        324
+      ],
+      [
+        "vahvistaa",
+        304
+      ],
+      [
+        "kehittää",
+        253
+      ],
+      [
+        "varmistaa",
+        245
+      ],
+      [
+        "selvittää",
+        202
+      ],
+      [
+        "tukea",
+        198
+      ],
+      [
+        "parantaa",
+        189
+      ],
+      [
+        "lisätä",
+        172
+      ],
+      [
+        "turvata",
+        163
+      ],
+      [
+        "voida",
+        145
+      ],
+      [
+        "toteuttaa",
+        144
+      ],
+      [
+        "tehdä",
+        140
+      ],
+      [
+        "huomioida",
+        134
+      ],
+      [
+        "toimia",
+        119
+      ],
+      [
+        "uudistaa",
+        119
+      ],
+      [
+        "arvioida",
+        110
+      ],
+      [
+        "mahdollistaa",
+        109
+      ],
+      [
+        "vähentää",
+        99
+      ],
+      [
+        "hyödyntää",
+        96
+      ]
+    ],
+    "top_adjs": [
+      [
+        "vahva",
+        291
+      ],
+      [
+        "välittävä",
+        250
+      ],
+      [
+        "julkinen",
+        148
+      ],
+      [
+        "kansallinen",
+        131
+      ],
+      [
+        "uusi",
+        122
+      ],
+      [
+        "hyvä",
+        113
+      ],
+      [
+        "tehtävä",
+        90
+      ],
+      [
+        "kansainvälinen",
+        88
+      ],
+      [
+        "oleva",
+        85
+      ],
+      [
+        "erityinen",
+        84
+      ]
+    ],
+    "_builder_count": 715,
+    "_hospice_count": 852,
+    "_intent_count": 971,
+    "_mechanism_count": 293,
+    "_procrastination_count": 345
+  }
+]

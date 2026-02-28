@@ -1,0 +1,16 @@
+[project]
+name = "hallitusohjelmat-analysis"
+version = "1.0.0"
+description = "Morphological analysis of Finnish government programs 1917-2023"
+requires-python = ">=3.11"
+license = "ISC"
+dependencies = [
+    "libvoikko",
+    "matplotlib>=3.10.8",
+    "numpy>=1.26",
+]
+
+[dependency-groups]
+dev = [
+    "jupyter>=1.1.1",
+]
